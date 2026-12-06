@@ -58,7 +58,7 @@ button{font:inherit;cursor:pointer}
 /* el móvil */
 .tel{background:var(--wa);border-color:#000;position:relative;color:#e9edef}
 .tel-cab{display:flex;gap:10px;align-items:center;padding:10px 12px;background:var(--wa2)}
-.tel-cab .avatar{width:38px;height:38px;border-radius:50%;background:#fff;display:grid;place-items:center}
+.tel-cab .avatar{width:38px;height:38px;border-radius:50%;background:#fff;overflow:hidden;display:grid;place-items:center}
 .tel-cab .avatar svg{width:26px;height:26px}
 .tel-cab .n{font-weight:600}.tel-cab .e{font-size:11.5px;color:#8696a0}
 .pausa{background:#3b2f00;color:#ffd75e;font-size:12px;padding:6px 12px;text-align:center}
@@ -310,7 +310,7 @@ tbody tr:hover>td{background:color-mix(in srgb,var(--p-marca) 4%,transparent)}
 
   <section class="col tel" aria-label="Conversación de WhatsApp">
     <div class="tel-cab">
-      <div class="avatar"><svg viewBox="0 0 32 32"><path d="M6 27 13 5h6l7 22" fill="none" stroke="#0d4c92" stroke-width="3.2" stroke-linejoin="round"/><path d="M16 9v3M16 15v3M16 21v3" stroke="#e0a800" stroke-width="2.6" stroke-linecap="round"/></svg></div>
+      <div class="avatar"><img src="../assets/marca/icono.svg" alt="" width="38" height="38" style="border-radius:50%"></div>
       <div><div class="n" id="nombreChat">Autoescuela</div><div class="e" id="quien">cuenta de empresa</div></div>
     </div>
     <div class="pausa" id="pausa" hidden>Chat atendido por la oficina · el bot está en pausa</div>

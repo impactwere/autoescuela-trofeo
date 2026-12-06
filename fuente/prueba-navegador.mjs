@@ -114,6 +114,9 @@ try {
   ok(/reservad|apuntad|✅/i.test(r), `la práctica queda reservada → ${r.slice(0, 90)}`);
   r = await decir('mis prácticas');
   ok(/Tus prácticas/i.test(r), 'mis prácticas');
+  // CAPTURAS=carpeta guarda cómo se ven el chat y el panel (para revisar el diseño)
+  const capturar = async (nombre) => { if (!process.env.CAPTURAS) return; fs.mkdirSync(process.env.CAPTURAS, { recursive: true }); const c = await cdp('Page.captureScreenshot', { format: 'png' }); fs.writeFileSync(path.join(process.env.CAPTURAS, `${nombre}.png`), Buffer.from(c.result.data, 'base64')); };
+  await capturar('chat-alumna');
 
   console.log('Panel');
   await ir(BASE + 'panel/');
@@ -122,6 +125,7 @@ try {
   await hasta(`!document.querySelector('.acceso')`, 4000);
   ok(await hasta(`document.body.innerText.includes('Lucía')`, 15000), 'la alumna matriculada en la web aparece en el panel');
   ok(/Panel de oficina|Trofeo/.test(await js('document.title')), 'título del panel');
+  await capturar('panel');
 } catch (e) { fallos++; console.log('  ✗ excepción:', e.message); }
 
 const malos = errores.filter((e) => !/favicon|ERR_ABORTED/.test(e));

@@ -75,6 +75,9 @@ cambia('--azul:#0d4c92;--azul2:#0a3d76;--amarillo:#ffc400;', '--azul:#14513f;--a
 cambia('<title>Autoescuela · asistente de WhatsApp y panel de oficina</title>', `<title>Panel de oficina · ${N.nombre}</title>\n<link rel="icon" href="../assets/marca/icono.svg" type="image/svg+xml">\n<meta name="robots" content="noindex">\n<meta name="theme-color" content="#14513f">\n<link rel="stylesheet" href="../css/acceso.css">`, 'el título');
 cambia('<header class="barra">', '<header class="barra">\n  <a class="volver" href="../" title="Volver a la web" aria-label="Volver a la web">←</a>', 'la cabecera');
 h = h.replace(/<div class="senal" aria-hidden="true">[\s\S]*?<\/div>/, '<div class="senal" aria-hidden="true"><img src="../assets/marca/icono.svg" alt="" width="32" height="32"></div>');
+// el avatar del chat del simulador: el trofeo, no la «A» de la plantilla
+h = h.replace(/(<div class="tel-cab">[\s\S]*?<div class="avatar">)<svg[\s\S]*?<\/svg>(<\/div>)/, '$1<img src="../assets/marca/icono.svg" alt="" width="38" height="38" style="border-radius:50%">$2');
+cambia('.tel-cab .avatar{width:38px;height:38px;border-radius:50%;background:#fff;', '.tel-cab .avatar{width:38px;height:38px;border-radius:50%;background:#fff;overflow:hidden;', 'el avatar del chat');
 cambia('<span class="sub">Asistente de WhatsApp y panel de oficina</span>', '<span class="sub">Panel de oficina</span>', 'el subtítulo');
 cambia('<span class="chip">Datos de demostración</span>', '<span class="chip" title="Los datos de esta demostración viven solo en este navegador">Demostración</span>', 'el aviso de demostración');
 // el motor del bot va antes que el código del panel: sus fetch('/api/...') los atiende él
