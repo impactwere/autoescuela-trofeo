@@ -55,7 +55,7 @@
       ['Tasa de Tráfico (aparte, una vez)', euros(A.tasaDGT)],
       ['Edad mínima', `${p.edad} años${p.id === 'B' ? ' (teórico desde los 17)' : ''}`],
     ];
-    $('tarifa').innerHTML = `<div class="tarifa-foto"><img src="${foto}" alt="${esc(alt)}" width="960" height="640" loading="lazy"></div>
+    $('tarifa').innerHTML = `<div class="tarifa-foto"><img src="${foto}" srcset="${foto.replace('-960', '-500')} 500w, ${foto} 960w" sizes="(max-width: 980px) 100vw, 50vw" alt="${esc(alt)}" width="960" height="640" loading="lazy"></div>
       <div class="tarifa-txt">
         <h3>${esc(p.nombre)}</h3>
         <p class="nota">${esc(p.nota)}</p>
@@ -123,7 +123,7 @@
   const nombreP = (id) => permiso(id)?.corto || id;
   $('flota').innerHTML = (A.profesores || []).map((pr) => {
     const [f, alt] = FOTO_PROFE(pr);
-    return `<article class="vehiculo"><div class="foto"><img src="${f}" alt="${esc(alt)}" width="960" height="720" loading="lazy"></div><div class="txt"><h3>${esc(pr.coche.replace(/\s*\(.*\)/, ''))}</h3><p>${/\(([^)]+)\)/.test(pr.coche) ? `Cambio ${esc(pr.coche.match(/\(([^)]+)\)/)[1])}. ` : ''}Con ${esc(pr.nombre)}.</p><div class="chips">${pr.permisos.filter((x) => permiso(x) && !permiso(x).combinado).map((x) => `<span class="chip">${esc(nombreP(x))}</span>`).join('')}</div></div></article>`;
+    return `<article class="vehiculo"><div class="foto"><img src="${f}" srcset="${f.replace('-960', '-500')} 500w, ${f} 960w" sizes="(max-width: 620px) 100vw, (max-width: 980px) 50vw, 33vw" alt="${esc(alt)}" width="960" height="720" loading="lazy"></div><div class="txt"><h3>${esc(pr.coche.replace(/\s*\(.*\)/, ''))}</h3><p>${/\(([^)]+)\)/.test(pr.coche) ? `Cambio ${esc(pr.coche.match(/\(([^)]+)\)/)[1])}. ` : ''}Con ${esc(pr.nombre)}.</p><div class="chips">${pr.permisos.filter((x) => permiso(x) && !permiso(x).combinado).map((x) => `<span class="chip">${esc(nombreP(x))}</span>`).join('')}</div></div></article>`;
   }).join('');
 
   // ---------------------------------------------------------------- profesionales
