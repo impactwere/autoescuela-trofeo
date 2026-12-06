@@ -195,7 +195,7 @@ p{margin:0}
 .movil-msgs{display:flex;flex-direction:column;gap:7px;height:430px;padding:14px 12px;overflow:hidden;font-size:14.5px;line-height:1.38}
 .movil-msgs .cm{max-width:88%;padding:7px 10px 5px;border-radius:9px;background:#fff;box-shadow:0 1px 1px rgb(0 0 0 / .08)}
 .movil-msgs .cm.yo{align-self:flex-end;background:#d9fdd3}
-.movil-msgs .bt{align-self:flex-start;display:flex;gap:6px;max-width:88%}
+.movil-msgs .bt{align-self:flex-start;display:flex;flex-wrap:wrap;gap:6px;max-width:92%}
 .movil-msgs .bt span{white-space:nowrap;padding:7px 10px;border-radius:9px;background:#fff;color:#027eb5;font-weight:600;font-size:13.5px;box-shadow:0 1px 1px rgb(0 0 0 / .08)}
 .movil-msgs>*{animation:msg .5s var(--sale) both}
 @keyframes msg{from{opacity:0;transform:translateY(10px)}}
@@ -270,6 +270,7 @@ p{margin:0}
   .hero-precio{align-items:center}
   .pasos,.franja-datos,.flota,.funciones,.pro{grid-template-columns:1fr}
   .pro-tarjeta{min-height:0}
+  .movil-msgs{height:340px}
   .tarifa-acc .btn,.acciones .btn,.calc-total .btn{width:100%}
   .lineas li{font-size:15.5px}
   .pie .wrap{grid-template-columns:1fr}
