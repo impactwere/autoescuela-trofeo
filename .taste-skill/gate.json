@@ -1,0 +1,2153 @@
+{
+ "start": "2026-12-06T17:25:52.045Z",
+ "round": 1,
+ "idle": 0,
+ "errors": 1,
+ "status": "fail",
+ "history": [
+  {
+   "at": "2026-12-06T17:30:41.513Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 53,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": "index.html",
+  "url": null,
+  "root": null,
+  "kind": "place",
+  "category": "carnet de coche y moto",
+  "primary": "Matricularme por WhatsApp",
+  "rounds": 3,
+  "start": "2026-12-06T17:25:52.045Z",
+  "by": "gate.mjs --start"
+ },
+ "manual": true,
+ "roundKey": "cb57830245cbce5a:da39a3ee",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": null,
+ "fp": "cb57830245cbce5a",
+ "page": "index.html",
+ "found": {
+  "fails": [
+   {
+    "check": "nav",
+    "where": "header#cab > div.wrap > a.marca \"Trofeo AUTOESCUELA · MARCHAMALO\"",
+    "msg": "nav link wraps to a second line",
+    "fix": "make the nav one bar from the content's left edge to its right edge, with every link and action inside it",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "nav"
+    ],
+    "wheres": [
+     "header#cab > div.wrap > a.marca \"Trofeo AUTOESCUELA · MARCHAMALO\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "div#movilMsgs \"Hola! cuánto cuesta sacarse el carnet de\"",
+    "msg": "starts \"msg\" (0.5 s) the moment it is scrolled into view (an IntersectionObserver) on p.cm.yo:nth-of-type(1)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "div#movilMsgs \"Hola! cuánto cuesta sacarse el carnet de\""
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "section#calculadora \"¿Cuánto te va a costar en total?\"",
+    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#calculadora \"¿Cuánto te va a costar en total?\""
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "section#como-funciona \"Del primer test al carnet, en cuatro pas\"",
+    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#como-funciona \"Del primer test al carnet, en cuatro pas\""
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "section#profesionales \"Camión, autobús, remolques, CAP y ADR\"",
+    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#profesionales \"Camión, autobús, remolques, CAP y ADR\""
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "section#asistente \"Un asistente que contesta mientras la of\"",
+    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#asistente \"Un asistente que contesta mientras la of\""
+    ]
+   },
+   {
+    "check": "card-visual",
+    "where": "ol#pasos \"Te matriculas Te matriculas y te damos a\"",
+    "msg": "4 cards hold only text: no picture, icon, UI fragment or effect in any of them",
+    "fix": "give the cards a visual: an inset panel with a UI fragment, a photograph or real icons",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "card-visual"
+    ],
+    "wheres": [
+     "ol#pasos \"Te matriculas Te matriculas y te damos a\""
+    ]
+   },
+   {
+    "check": "card-visual",
+    "where": "section#asistente > div.wrap.asistente > div:nth-of-type(1) > div.funciones \"Matrícula en 4 preguntas Con código para\"",
+    "msg": "4 cards hold only text: no picture, icon, UI fragment or effect in any of them",
+    "fix": "give the cards a visual: an inset panel with a UI fragment, a photograph or real icons",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "card-visual"
+    ],
+    "wheres": [
+     "section#asistente > div.wrap.asistente > div:nth-of-type(1) > div.funciones \"Matrícula en 4 preguntas Con código para\""
+    ]
+   },
+   {
+    "check": "button-styles",
+    "where": "(one screen)",
+    "msg": "4 button styles on one screen: pill, fill #14513f, outline #14513f (\"Matricularme\"); pill, fill #f2b33d, outline #f2b33d (\"Matricularme por WhatsApp\"); pill, outline #ffffff (\"Ver todas las tarifas\"); pill, fill #25d366 (\"¿Te ayudo con el carnet? 🚗\"); the odd ones out: \"Ver todas las tarifas\", \"¿Te ayudo con el carnet? 🚗\"",
+    "fix": "one primary and one secondary button: one shape, one height per size, one label size",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "button-styles"
+    ],
+    "wheres": [
+     "(one screen)"
+    ]
+   },
+   {
+    "check": "button-styles",
+    "where": "(the page)",
+    "msg": "5 button styles on the page: pill, fill #14513f, outline #14513f x5 (\"Matricularme\"); pill, fill #f2b33d, outline #f2b33d x3 (\"Matricularme por WhatsApp\"); pill, outline #ffffff x2 (\"Ver todas las tarifas\"); pill, fill #25d366 x1 (\"¿Te ayudo con el carnet? 🚗\"); pill, outline #14513f x4 (\"Calcular el total\")",
+    "fix": "one primary and one secondary button: one shape, one height per size, one label size",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "button-styles"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "copy-headings",
+    "where": "h2#tCalc \"¿Cuánto te va a costar en total?\"",
+    "msg": "\"¿Cuánto te va a costar en total?\" names no product, part, place or section (8 headings like it; at most one brand line per page) (and 7 more like it: \"Clases en el aula y test\", \"Siempre con el mismo pro\", \"Remolques (BE, CE, DE)\", \"CAP inicial y continua\", ...)",
+    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "copy-headings"
+    ],
+    "wheres": [
+     "h2#tCalc \"¿Cuánto te va a costar en total?\""
+    ]
+   },
+   {
+    "check": "heading-scale",
+    "where": "h2#tCierre \"El carnet empieza con un «hola»\"",
+    "msg": "h2 headings in 2 sizes, 64px (\"Lo que cuesta cada carne\") to 88px (x1.38)",
+    "fix": "size headings by level: the h1 largest, one size per level, each level below the one above",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "heading-scale"
+    ],
+    "wheres": [
+     "h2#tCierre \"El carnet empieza con un «hola»\""
+    ]
+   },
+   {
+    "check": "heading-scale",
+    "where": "article#tarifa > div.tarifa-txt > h3 \"Permiso B (coche)\"",
+    "msg": "h3 headings in 2 sizes, 22px (\"Camión (C y C1)\") to 44px (x2.00)",
+    "fix": "size headings by level: the h1 largest, one size per level, each level below the one above",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "heading-scale"
+    ],
+    "wheres": [
+     "article#tarifa > div.tarifa-txt > h3 \"Permiso B (coche)\""
+    ]
+   },
+   {
+    "check": "heading-scale",
+    "where": "h2#tVisita \"La oficina, en el centro de Marchamalo\"",
+    "msg": "the text under this h2 reads larger: its letters are 33.0px tall (x-height, 64px) against the heading's 33.0px (x-height, 64px)",
+    "fix": "set the heading larger than the text under it, or that text smaller: the heading reads first",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "heading-scale"
+    ],
+    "wheres": [
+     "h2#tVisita \"La oficina, en el centro de Marchamalo\""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "div.wrap > div.sec-cab > div > p.entradilla \"Matrícula, prácticas sueltas y bonos de \"",
+    "msg": "body text in #56635d on #f6f4ee reads 5.72:1 (needs 7:1); 4 like it, like \"La matrícula incluye t\", \"De lunes a viernes de \", \"Pregunta precios, matr\"",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "div.wrap > div.sec-cab > div > p.entradilla \"Matrícula, prácticas sueltas y bonos de \""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "article#tarifa > div.tarifa-txt > p.nota \"Coches de hasta 3.500 kg y 9 plazas, y r\"",
+    "msg": "body text in #56635d on #ffffff reads 6.29:1 (needs 7:1); 7 like it, like \"Preparas el teórico (o\", \"Con la matrícula tiene\", \"Con código para pagar \"",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "article#tarifa > div.tarifa-txt > p.nota \"Coches de hasta 3.500 kg y 9 plazas, y r\""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "div.wrap > div.sec-cab > div > p.entradilla \"Elige el permiso y cuántas prácticas cre\"",
+    "msg": "body text in #cbd9d5 on #14513f reads 6.32:1 (needs 7:1); 2 like it, like \"Para trabajar conducie\"",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "div.wrap > div.sec-cab > div > p.entradilla \"Elige el permiso y cuántas prácticas cre\""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "p#calcNota \"Cálculo orientativo: el número de prácti\"",
+    "msg": "body text in #c4d4cf on #14513f reads 5.98:1 (needs 7:1)",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "p#calcNota \"Cálculo orientativo: el número de prácti\""
+    ]
+   },
+   {
+    "check": "photo-upscale",
+    "where": "section#visita > div.wrap.visita > div.foto-marco > img \"img: Casa Consistorial de Marchamalo, en\"",
+    "msg": "photo-f45511473-960.webp: 720x540 shown at 564x787, blown up 1.46x",
+    "fix": "use a source at least as wide as the picture is shown (twice that for sharp screens)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "photo-upscale"
+    ],
+    "wheres": [
+     "section#visita > div.wrap.visita > div.foto-marco > img \"img: Casa Consistorial de Marchamalo, en\""
+    ]
+   },
+   {
+    "check": "section-tile",
+    "where": "section#profesionales \"Camión, autobús, remolques, CAP y ADR\"",
+    "msg": "the section is 762px tall (0.85 screens at 1440x900), shorter than the screen: its tile (the screen from its top) shows 688px of it and 139px of the next section (\"Un asistente que contesta mien\"), its text \"WHATSAPP A CUALQUIER HORA\" on screen",
+    "fix": "set every section after the hero to one screen or two (height: calc(var(--h,1) * 100vh)) and fit its content above --padb",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-tile"
+    ],
+    "wheres": [
+     "section#profesionales \"Camión, autobús, remolques, CAP y ADR\""
+    ]
+   },
+   {
+    "check": "section-tile",
+    "where": "section#preguntas \"Lo que más nos preguntáis\"",
+    "msg": "the section is 979px tall (1.09 screens at 1440x900), not one screen or two: the screen one screen on from its top (scroll 8100px) shows 6px of it and 821px of the next section, its heading \"La oficina, en el centro de Ma\" on screen",
+    "fix": "set every section after the hero to one screen or two (height: calc(var(--h,1) * 100vh)) and fit its content above --padb",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-tile"
+    ],
+    "wheres": [
+     "section#preguntas \"Lo que más nos preguntáis\""
+    ]
+   },
+   {
+    "check": "focus-visible",
+    "where": "a.saltar \"Saltar al contenido\"",
+    "msg": "Tab stop 1, a \"Saltar al contenido\": its focus change is faint: 1.69:1 against the ground, 3:1 needed",
+    "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-visible"
+    ],
+    "wheres": [
+     "a.saltar \"Saltar al contenido\""
+    ]
+   },
+   {
+    "check": "focus-visible",
+    "where": "header#cab > div.wrap > a.marca \"Autoescuela Trofeo, inicio\"",
+    "msg": "Tab stop 2, a \"Autoescuela Trofeo, inicio\": its focus change is faint: 1.69:1 against the ground, 3:1 needed",
+    "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-visible"
+    ],
+    "wheres": [
+     "header#cab > div.wrap > a.marca \"Autoescuela Trofeo, inicio\""
+    ]
+   },
+   {
+    "check": "focus-visible",
+    "where": "nav#nav > a:nth-of-type(1) \"Tarifas\"",
+    "msg": "Tab stop 3, a \"Tarifas\": its focus change is faint: 1.69:1 against the ground, 3:1 needed",
+    "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-visible"
+    ],
+    "wheres": [
+     "nav#nav > a:nth-of-type(1) \"Tarifas\""
+    ]
+   },
+   {
+    "check": "focus-visible",
+    "where": "nav#nav > a:nth-of-type(2) \"Calculadora\"",
+    "msg": "Tab stop 4, a \"Calculadora\": its focus change is faint: 1.69:1 against the ground, 3:1 needed",
+    "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-visible"
+    ],
+    "wheres": [
+     "nav#nav > a:nth-of-type(2) \"Calculadora\""
+    ]
+   },
+   {
+    "check": "hero-enter",
+    "where": "main#principal > section.hero",
+    "msg": "the hero does not enter on load: no head line setting html.m-enter (motion.md, The hero's entrance)",
+    "fix": "put data-enter on the hero <section> and keep the head line from starter.html that sets html.m-enter",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "hero-enter"
+    ],
+    "wheres": [
+     "main#principal > section.hero"
+    ]
+   },
+   {
+    "check": "moment-none",
+    "where": "(the page)",
+    "msg": "a place page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+    "fix": "deal one (moments.mjs pick --page place --photo) and mount it in its own section",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "moment-none"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "hero-screen",
+    "where": "main#principal > section.hero \"Autoescuela en Marchamalo · Guadalajara \"",
+    "msg": "the hero ends at 939px on a 900px screen, 39px below the fold: it ends at the fold, 1px either way (SR-1)",
+    "fix": "make the hero exactly one screen (height: 100svh, its content fitted inside), never taller or shorter",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "hero-screen"
+    ],
+    "wheres": [
+     "main#principal > section.hero \"Autoescuela en Marchamalo · Guadalajara \""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "footer.pie \"TrofeoAutoescuela · Marchamalo Carnet de\"",
+    "msg": "the section is 536px tall (0.6 screens), 364px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+    "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "footer.pie \"TrofeoAutoescuela · Marchamalo Carnet de\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "section#tarifas \"Permisos y tarifas Lo que cuesta cada ca\"",
+    "msg": "the section is 1255px tall (1.4 screens), 355px over one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+    "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "section#tarifas \"Permisos y tarifas Lo que cuesta cada ca\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "section#como-funciona \"Cómo funciona Del primer test al carnet,\"",
+    "msg": "the section is 736px tall (0.8 screens), 164px short of one screen (900px): every section after the hero is one screen or two, 2px either way (and 8 more like it: \"Empieza hoy El carnet em\", \"Permisos profesionales C\", \"Dónde estamos La oficina\") (SR-2)",
+    "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "section#como-funciona \"Cómo funciona Del primer test al carnet,\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "section#calculadora \"Calculadora del carnet ¿Cuánto te va a c\"",
+    "msg": "the section starts at 2194px, 394px below the screen grid (2 x 900px): sections start on whole screens (SR-2)",
+    "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "section#calculadora \"Calculadora del carnet ¿Cuánto te va a c\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "section#teorico \"El teórico Clases en el aula y tests en \"",
+    "msg": "the section starts at 3813px, 213px below the screen grid (4 x 900px): sections start on whole screens (and 8 more like it: \"Empieza hoy El carnet em\", \"Permisos profesionales C\", \"Prácticas y vehículos Si\") (SR-2)",
+    "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "section#teorico \"El teórico Clases en el aula y tests en \""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "main#principal",
+    "msg": "the page is 11.6 screens long (10443px on a 900px screen): a place page runs 3 to 6 screens (over 7 FAIL) (SR-2)",
+    "fix": "keep a place page at 3 to 6 screens: merge a short block into the section above, or cut a section",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "main#principal"
+    ]
+   },
+   {
+    "check": "one-section",
+    "where": "section#tarifas \"Permisos y tarifas Lo que cuesta cada ca\"",
+    "msg": "the screen at scroll 1800px (stride 2) shows 321px of section 2 and the content of 2 sections, over 24px each beside section 3: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+    "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-section"
+    ],
+    "wheres": [
+     "section#tarifas \"Permisos y tarifas Lo que cuesta cada ca\""
+    ]
+   },
+   {
+    "check": "one-section",
+    "where": "section#calculadora \"Calculadora del carnet ¿Cuánto te va a c\"",
+    "msg": "the screen at scroll 2700px (stride 3) shows 304px of section 3 and the content of 2 sections, over 24px each beside section 4: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+    "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-section"
+    ],
+    "wheres": [
+     "section#calculadora \"Calculadora del carnet ¿Cuánto te va a c\""
+    ]
+   },
+   {
+    "check": "one-section",
+    "where": "main#principal > section.cierre \"Empieza hoy El carnet empieza con un «ho\"",
+    "msg": "the screen at scroll 9543px (the top of section 12) shows 291px of section 11 and the content of 2 sections, over 24px each beside section 12: a screen shows one section (another may peek 8px, 24px WARN) (and 11 more like it: scroll 3077px, scroll 9164px, scroll 3600px) (SR-4)",
+    "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-section"
+    ],
+    "wheres": [
+     "main#principal > section.cierre \"Empieza hoy El carnet empieza con un «ho\""
+    ]
+   },
+   {
+    "check": "one-heading",
+    "where": "h2#tComo \"Del primer test al carnet, en cuatro pas\"",
+    "msg": "headings of two sections show whole on one screen at 9 of 191 scroll positions (4.7%; at scroll 2450, 2500, 2550, 2600px), here with \"1104,05 €\": at most 3% on a desktop (SR-5)",
+    "fix": "make the sections one screen tall so their headings sit a screen apart and two never share one",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-heading"
+    ],
+    "wheres": [
+     "h2#tComo \"Del primer test al carnet, en cuatro pas\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "a.saltar \"Saltar al contenido\"",
+    "msg": "a <a> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "a.saltar \"Saltar al contenido\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "header#cab \"TrofeoAutoescuela · Marchamalo Tarifas C\"",
+    "msg": "a <header> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "header#cab \"TrofeoAutoescuela · Marchamalo Tarifas C\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "footer.pie \"TrofeoAutoescuela · Marchamalo Carnet de\"",
+    "msg": "a <footer> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (and 4 more like it: \"¿Te ayudo con el carnet?\", \"Manos de un alumno al vo\", \"Autoescuela en Marchamal\") (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "footer.pie \"TrofeoAutoescuela · Marchamalo Carnet de\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "article#tarifa > div.tarifa-txt > h3 \"Permiso B (coche)\"",
+    "msg": "4 text blocks start on a left line at x 779, 659px from the container's left: text starts on the container's left, or on one split line (x 630, 732, 834) (also \"Coches de hasta 3.500 kg y 9 pla\", \"290 €matrícula\", \"290 €\") (SR-6)",
+    "fix": "start the text on the container's left, or on the one split line every split shares",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "article#tarifa > div.tarifa-txt > h3 \"Permiso B (coche)\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "div.calc > div.calc-total > div.suma > span \"Total aproximado\"",
+    "msg": "2 text blocks start on a left line at x 749, 629px from the container's left: text starts on the container's left, or on one split line (x 630, 732, 834) (also \"Cálculo orientativo: el número d\") (SR-6)",
+    "fix": "start the text on the container's left, or on the one split line every split shares",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "div.calc > div.calc-total > div.suma > span \"Total aproximado\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "main#principal > section.hero > div.wrap > p.antetitulo \"Autoescuela en Marchamalo · Guadalajara\"",
+    "msg": "11 text blocks start on a left line at x 156, 36px from the container's left: text starts on the container's left, or on one split line (x 630, 732, 834) (also \"Permisos y tarifas\", \"Calculadora del carnet\", \"Cómo funciona\") (and 1 more like it: x 137) (SR-6)",
+    "fix": "start the text on the container's left, or on the one split line every split shares",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "main#principal > section.hero > div.wrap > p.antetitulo \"Autoescuela en Marchamalo · Guadalajara\""
+    ]
+   },
+   {
+    "check": "split-pair",
+    "where": "section#teorico > div.wrap.doble \"El teórico Clases en el aula y tests en \"",
+    "msg": "the two columns of the split start 167px apart at the top (centred on each other): a split's columns are top-aligned, 8px either way (SR-8)",
+    "fix": "top-align both columns of the split (align-items: start)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "split-pair"
+    ],
+    "wheres": [
+     "section#teorico > div.wrap.doble \"El teórico Clases en el aula y tests en \""
+    ]
+   },
+   {
+    "check": "split-pair",
+    "where": "section#asistente > div.wrap.asistente \"WhatsApp a cualquier hora Un asistente q\"",
+    "msg": "the two columns of the split start 63px apart at the top: a split's columns are top-aligned, 8px either way (SR-8)",
+    "fix": "top-align both columns of the split (align-items: start)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "split-pair"
+    ],
+    "wheres": [
+     "section#asistente > div.wrap.asistente \"WhatsApp a cualquier hora Un asistente q\""
+    ]
+   },
+   {
+    "check": "split-pair",
+    "where": "article#tarifa \"Permiso B (coche) Coches de hasta 3.500 \"",
+    "msg": "the two columns of the split start 44px apart at the top (centred on each other): a split's columns are top-aligned, 8px either way (and 1 more like it: \"Preguntas frecuentes Lo \") (SR-8)",
+    "fix": "top-align both columns of the split (align-items: start)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "split-pair"
+    ],
+    "wheres": [
+     "article#tarifa \"Permiso B (coche) Coches de hasta 3.500 \""
+    ]
+   },
+   {
+    "check": "split-pair",
+    "where": "section#preguntas > div.wrap.preguntas \"Preguntas frecuentes Lo que más nos preg\"",
+    "msg": "the split's columns are off the page's one pair of lines: its right column starts at x 643, the first split's at 735; its right column starts at x 643, on none of the split lines 732 (k=6) (SR-8)",
+    "fix": "start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "split-pair"
+    ],
+    "wheres": [
+     "section#preguntas > div.wrap.preguntas \"Preguntas frecuentes Lo que más nos preg\""
+    ]
+   },
+   {
+    "check": "heading-scale",
+    "where": "b#calcTotal \"1104,05 €\"",
+    "msg": "the figure \"1104,05 €\" is set at 56px, larger than the h1 (52px)",
+    "fix": "set figures below the h1: a stat reads as data, not as the headline",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "heading-scale"
+    ],
+    "wheres": [
+     "b#calcTotal \"1104,05 €\""
+    ]
+   },
+   {
+    "check": "off-grid",
+    "where": "div#acordeon > details:nth-of-type(1) > summary \"¿Cuánto se tarda en sacar el carnet?\"",
+    "msg": "left edge at 24px, 4px off the page margin at 20px (101 elements); 11 more in this section off the grid too (summary at 24px, summary at 24px, summary at 24px, summary at 24px, ...)",
+    "fix": "move it onto the page margin, or the column edge its section uses",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "off-grid"
+    ],
+    "wheres": [
+     "div#acordeon > details:nth-of-type(1) > summary \"¿Cuánto se tarda en sacar el carnet?\""
+    ]
+   },
+   {
+    "check": "photo-upscale",
+    "where": "main#principal > section.hero > img.hero-foto \"img: Manos de un alumno al volante, en l\"",
+    "msg": "photo-f147385625-960.webp: 389x261 shown at 390x839, blown up 3.21x",
+    "fix": "use a source at least as wide as the picture is shown (twice that for sharp screens)",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "photo-upscale"
+    ],
+    "wheres": [
+     "main#principal > section.hero > img.hero-foto \"img: Manos de un alumno al volante, en l\""
+    ]
+   },
+   {
+    "check": "photo-upscale",
+    "where": "main#principal > section.cierre > img \"img: photo-f75370797-500.webp\"",
+    "msg": "photo-f75370797-500.webp: 390x292 shown at 390x693, blown up 2.37x",
+    "fix": "use a source at least as wide as the picture is shown (twice that for sharp screens)",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "photo-upscale"
+    ],
+    "wheres": [
+     "main#principal > section.cierre > img \"img: photo-f75370797-500.webp\""
+    ]
+   },
+   {
+    "check": "off-viewport",
+    "where": "header#cab > div.wrap > button#menuBoton",
+    "msg": "at 320px wide it runs 9px past the screen's right edge (the page is 329px wide and scrolls sideways)",
+    "fix": "keep it inside the screen at this width: let it shrink, wrap or stack",
+    "widths": [
+     320
+    ],
+    "from": "consistency",
+    "ids": [
+     "off-viewport"
+    ],
+    "wheres": [
+     "header#cab > div.wrap > button#menuBoton"
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "no-visual",
+    "where": "section#teorico \"Clases en el aula y tests en el móvil\"",
+    "msg": "pictures, effects and mocks cover 19% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "text-only",
+    "where": "section#preguntas \"Lo que más nos preguntáis\"",
+    "msg": "the section is only text: no picture, icon, mock or effect in it",
+    "fix": "give the section a visual: a photograph that fits, the real icons, or a UI fragment on a ground",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-headline",
+    "where": "h1#titulo \"Tu carnet de coche y moto, a la primera\"",
+    "msg": "the h1 has 9 words (2 to 8 read at a glance)",
+    "fix": "put the category noun in the h1 (and who it is for, or where), in 2 to 8 words",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-headings",
+    "where": "ol#pasos > li.paso:nth-of-type(3) > h3 \"Haces las prácticas\"",
+    "msg": "the card title \"Haces las prácticas\" names no product, part, place or section (2 card titles like it) (and 1 more like it: \"Te presentamos al examen\")",
+    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-buttons",
+    "where": "a.saltar \"Saltar al contenido\"",
+    "msg": "\"Saltar al contenido\" does not start with a verb (book, buy, try, start, get, see...) (and 14 more like it: \"Matricularme\", \"Matricularme por WhatsAp\", \"Ver todas las tarifas\", \"Matricularme del B\", ...)",
+    "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-buttons",
+    "where": "div.wrap.asistente > div:nth-of-type(1) > div.acciones > a.btn.btn-linea \"Ver el panel de la oficina\"",
+    "msg": "\"Ver el panel de la oficina\" is 6 words (1 to 5)",
+    "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-actions",
+    "where": "(the page)",
+    "msg": "16 different button labels on the page (at most 10)",
+    "fix": "few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-actions",
+    "where": "section.hero > div.wrap > div.hero-acc > a.btn.btn-claro \"Ver todas las tarifas\"",
+    "msg": "2 labels for one target /index.html#tarifas: \"Ver todas las tarifas\", \"Ver tarifas\"",
+    "fix": "few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "heading-scale",
+    "where": "b#calcTotal \"1104,05 €\"",
+    "msg": "figures in 4 sizes, 34, 40, 72, 80px (\"290 €\" at 34px, \"1104,05 €\" at 80px)",
+    "fix": "set the page's figures (stats, measures, prices) in one or two sizes",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "col-edge",
+    "where": "div#acordeon \"¿Cuánto se tarda en sacar el carnet? ¿Ha\"",
+    "msg": "the second column starts at 6 places: 643px (section#preguntas), 735px (section#tarifas), 749px (section#calculadora), 756px (section#teorico, section#visita), 867px (section#asistente), 1062px (section#practicas)",
+    "fix": "start the second column of every split on the same one or two grid columns",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "main#principal > section.cierre / footer.pie",
+    "msg": "49px between these sections, -51% against the median 99px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-set",
+    "where": "section#teorico > div.wrap.doble > div.foto-marco.foto-ancha > img \"senal-40-960.webp\"",
+    "msg": "4 photographs in more than one look: saturation from 0.20 to 0.53; the odd one out is senal-40-960.webp",
+    "fix": "grade the photographs to one look (light, colour, warmth), or replace the odd one out",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-credit",
+    "where": "(the page text)",
+    "msg": "1 library source (wikimedia): the page credits wikimedia; confirm each shows the client's own product, place or people",
+    "fix": "confirm the library photograph shows the client's own product, place or people; otherwise replace it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-family",
+    "where": "header#cab",
+    "msg": "the nav's links and actions use 2 type families (Barlow Condensed, Barlow)",
+    "fix": "keep one nav on every screen: the same bar, fill, links and type",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "header#cab > div.wrap > a.marca \"Trofeo AUTOESCUELA · MARCHAMALO\"",
+    "msg": "\"Trofeo AUTOESCUELA · MARCHAMALO\" opens a section headed \"Tu carnet de coche y moto, a la primera\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "nav#nav > a:nth-of-type(1) \"Tarifas\"",
+    "msg": "\"Tarifas\" opens a section headed \"Lo que cuesta cada carnet, sin letra pequeña\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "nav#nav > a:nth-of-type(2) \"Calculadora\"",
+    "msg": "\"Calculadora\" opens a section headed \"¿Cuánto te va a costar en total?\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "nav#nav > a:nth-of-type(3) \"Cómo funciona\"",
+    "msg": "\"Cómo funciona\" opens a section headed \"Del primer test al carnet, en cuatro pasos\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "nav#nav > a:nth-of-type(4) \"Profesionales\"",
+    "msg": "\"Profesionales\" opens a section headed \"Camión, autobús, remolques, CAP y ADR\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "nav#nav > a:nth-of-type(6) \"Dónde estamos\"",
+    "msg": "\"Dónde estamos\" opens a section headed \"La oficina, en el centro de Marchamalo\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "link-styles",
+    "where": "section#como-funciona > div.wrap > div.sec-cab > a.enlace \"Qué papeles necesitas →\"",
+    "msg": "text links in 3 looks: no line, bold (1, like \"Qué papeles necesita\"); no line, regular (10, like \"Coche (B)\"); underline, regular (1, like \"ImpactWere\")",
+    "fix": "give text links one look wherever they sit: one underline, one weight",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "stranded-action",
+    "where": "div.wrap.asistente > div:nth-of-type(1) > div.acciones > button.btn \"Probar el asistente\"",
+    "msg": "stands 295px down from the nearest text of its block (\"Pregunta precios, matricúlate \") (and 3 more like it: \"Ver el panel de la ofici\", \"Cómo llegar\", \"Hablar con la oficina\")",
+    "fix": "put the button under or beside the text it belongs to",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-current",
+    "where": "header#cab",
+    "msg": "the nav stays on screen with 7 links to the page's sections, but never marks the one you are in (no link changes as the page scrolls)",
+    "fix": "mark the link of the section on screen (a colour, a weight or a line under it) as the visitor scrolls",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-repeat",
+    "where": "article#tarifa > div.tarifa-foto > img \"photo-f147385625.webp\"",
+    "msg": "the photograph photo-f147385625.webp is shown 2 times on the page: a picture the visitor has already seen",
+    "fix": "show each photograph once: a different picture of what this section names, or none",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "grounds",
+    "where": "footer.pie \"Trofeo AUTOESCUELA · MARCHAMALO Carnet d\"",
+    "msg": "5 flat grounds across the page (#0d3a2d section x2, #f6f4ee section x5, #14513f section x2, #ffffff section x2, #0b2a21 footer): three at most (the base, a surface, an inverse)",
+    "fix": "three flat grounds at most (the base, one surface, one inverse): lay the other bands on one of them",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "split-align",
+    "where": "section#teorico > div.wrap.doble \"Clases en el aula y tests en el móvil\"",
+    "msg": "the picture beside \"Clases en el aula y tests en e\" sits centred on a text column 343px taller: its top and bottom line up with nothing",
+    "fix": "set the picture's top on the heading's top (align-items: start), or let it run the column's full height",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "one-screen",
+    "where": "main#principal > section.cierre \"El carnet empieza con un «hola»\"",
+    "msg": "1 section is shorter than the screen, so the next one's heading or picture shows with it: \"El carnet empieza con un «hola»\" is 742px of the 827px under the nav, and \"PERMISOS\" shows below it",
+    "fix": "give each section the screen (min-height: 100svh less the nav, its content centred), or join two short ones into one",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "share-meta",
+    "where": "head",
+    "msg": "the head lacks twitter:card: a shared link shows no picture or title of its own",
+    "fix": "copy the head block of starter.html: og tags, twitter:card, the icon and theme-color (references/system.md, Head)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "assumed",
+    "where": "section#como-funciona > div.wrap > div.franja-datos:nth-of-type(2) > div.dato:nth-of-type(1) \"3-5 semanas de media para aprobar el teó\"",
+    "msg": "2 facts marked as assumed, for the report: \"3-5 semanas de media para aprobar el teórico\", \"15-25 prácticas suele necesitar el permiso B\"",
+    "fix": "list each assumed fact in the report for the client to confirm, or take it from the brief",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "ul#piePermisos > li:nth-of-type(1) > a \"Coche (B)\"",
+    "msg": "a 61x36px tap target (and 8 more like it on this screen): under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "div.wrap > div.pie-fin > span:nth-of-type(1) > a \"ImpactWere\"",
+    "msg": "a 69x20px tap target: under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "no-visual",
+    "where": "section#tarifas \"Lo que cuesta cada carnet, sin letra peq\"",
+    "msg": "pictures, effects and mocks cover 18% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "button-styles",
+    "where": "a.saltar \"Saltar al contenido\"",
+    "msg": "on the phone 13 buttons run the full width of their column, but 2 keep their own width, like \"Saltar al contenido\" is 173px of 390px: one action in two sizes",
+    "fix": "give every button the same width rule on the phone: all full width, or all at their own width",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "heading-scale",
+    "where": "h2#tCierre \"El carnet empieza con un «hola»\"",
+    "msg": "h2 headings in 2 sizes, 38px (\"Lo que cuesta cada carne\") to 46px (x1.21)",
+    "fix": "size headings by level: the h1 largest, one size per level, each level below the one above",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "heading-scale",
+    "where": "section#visita > div.wrap.visita > div.visita-txt > p.direccion \"C/ Profesor Eugenio Golbano Marchamalo ·\"",
+    "msg": "1 line of plain text set larger than the section headings (40px against h2 38px)",
+    "fix": "size headings by level: the h1 largest, one size per level, each level below the one above",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "orphan",
+    "where": "ul#docs > li:nth-of-type(4) \"Menores (permiso AM): autorización firma\"",
+    "msg": "its last line holds only \"DNI\"",
+    "fix": "rebalance the text (text-wrap: pretty, or a shorter line) so the last line holds more than one short word",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   }
+  ],
+  "crashed": [
+   "check.mjs could not run (exit 2: no Chrome found (set CHROME_PATH))"
+  ],
+  "seconds": {
+   "consistency": 286,
+   "layout": 0
+  }
+ },
+ "open": [
+  {
+   "check": "nav",
+   "where": "header#cab > div.wrap > a.marca \"Trofeo AUTOESCUELA · MARCHAMALO\"",
+   "msg": "nav link wraps to a second line",
+   "fix": "make the nav one bar from the content's left edge to its right edge, with every link and action inside it",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "nav"
+   ],
+   "wheres": [
+    "header#cab > div.wrap > a.marca \"Trofeo AUTOESCUELA · MARCHAMALO\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "div#movilMsgs \"Hola! cuánto cuesta sacarse el carnet de\"",
+   "msg": "starts \"msg\" (0.5 s) the moment it is scrolled into view (an IntersectionObserver) on p.cm.yo:nth-of-type(1)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "div#movilMsgs \"Hola! cuánto cuesta sacarse el carnet de\""
+   ]
+  },
+  {
+   "check": "no-visual",
+   "where": "section#calculadora \"¿Cuánto te va a costar en total?\"",
+   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#calculadora \"¿Cuánto te va a costar en total?\""
+   ]
+  },
+  {
+   "check": "no-visual",
+   "where": "section#como-funciona \"Del primer test al carnet, en cuatro pas\"",
+   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#como-funciona \"Del primer test al carnet, en cuatro pas\""
+   ]
+  },
+  {
+   "check": "no-visual",
+   "where": "section#profesionales \"Camión, autobús, remolques, CAP y ADR\"",
+   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#profesionales \"Camión, autobús, remolques, CAP y ADR\""
+   ]
+  },
+  {
+   "check": "no-visual",
+   "where": "section#asistente \"Un asistente que contesta mientras la of\"",
+   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#asistente \"Un asistente que contesta mientras la of\""
+   ]
+  },
+  {
+   "check": "card-visual",
+   "where": "ol#pasos \"Te matriculas Te matriculas y te damos a\"",
+   "msg": "4 cards hold only text: no picture, icon, UI fragment or effect in any of them",
+   "fix": "give the cards a visual: an inset panel with a UI fragment, a photograph or real icons",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "card-visual"
+   ],
+   "wheres": [
+    "ol#pasos \"Te matriculas Te matriculas y te damos a\""
+   ]
+  },
+  {
+   "check": "card-visual",
+   "where": "section#asistente > div.wrap.asistente > div:nth-of-type(1) > div.funciones \"Matrícula en 4 preguntas Con código para\"",
+   "msg": "4 cards hold only text: no picture, icon, UI fragment or effect in any of them",
+   "fix": "give the cards a visual: an inset panel with a UI fragment, a photograph or real icons",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "card-visual"
+   ],
+   "wheres": [
+    "section#asistente > div.wrap.asistente > div:nth-of-type(1) > div.funciones \"Matrícula en 4 preguntas Con código para\""
+   ]
+  },
+  {
+   "check": "button-styles",
+   "where": "(one screen)",
+   "msg": "4 button styles on one screen: pill, fill #14513f, outline #14513f (\"Matricularme\"); pill, fill #f2b33d, outline #f2b33d (\"Matricularme por WhatsApp\"); pill, outline #ffffff (\"Ver todas las tarifas\"); pill, fill #25d366 (\"¿Te ayudo con el carnet? 🚗\"); the odd ones out: \"Ver todas las tarifas\", \"¿Te ayudo con el carnet? 🚗\"",
+   "fix": "one primary and one secondary button: one shape, one height per size, one label size",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "button-styles"
+   ],
+   "wheres": [
+    "(one screen)"
+   ]
+  },
+  {
+   "check": "button-styles",
+   "where": "(the page)",
+   "msg": "5 button styles on the page: pill, fill #14513f, outline #14513f x5 (\"Matricularme\"); pill, fill #f2b33d, outline #f2b33d x3 (\"Matricularme por WhatsApp\"); pill, outline #ffffff x2 (\"Ver todas las tarifas\"); pill, fill #25d366 x1 (\"¿Te ayudo con el carnet? 🚗\"); pill, outline #14513f x4 (\"Calcular el total\")",
+   "fix": "one primary and one secondary button: one shape, one height per size, one label size",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "button-styles"
+   ],
+   "wheres": [
+    "(the page)"
+   ]
+  },
+  {
+   "check": "copy-headings",
+   "where": "h2#tCalc \"¿Cuánto te va a costar en total?\"",
+   "msg": "\"¿Cuánto te va a costar en total?\" names no product, part, place or section (8 headings like it; at most one brand line per page) (and 7 more like it: \"Clases en el aula y test\", \"Siempre con el mismo pro\", \"Remolques (BE, CE, DE)\", \"CAP inicial y continua\", ...)",
+   "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-headings"
+   ],
+   "wheres": [
+    "h2#tCalc \"¿Cuánto te va a costar en total?\""
+   ]
+  },
+  {
+   "check": "heading-scale",
+   "where": "h2#tCierre \"El carnet empieza con un «hola»\"",
+   "msg": "h2 headings in 2 sizes, 64px (\"Lo que cuesta cada carne\") to 88px (x1.38)",
+   "fix": "size headings by level: the h1 largest, one size per level, each level below the one above",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "heading-scale"
+   ],
+   "wheres": [
+    "h2#tCierre \"El carnet empieza con un «hola»\""
+   ]
+  },
+  {
+   "check": "heading-scale",
+   "where": "article#tarifa > div.tarifa-txt > h3 \"Permiso B (coche)\"",
+   "msg": "h3 headings in 2 sizes, 22px (\"Camión (C y C1)\") to 44px (x2.00)",
+   "fix": "size headings by level: the h1 largest, one size per level, each level below the one above",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "heading-scale"
+   ],
+   "wheres": [
+    "article#tarifa > div.tarifa-txt > h3 \"Permiso B (coche)\""
+   ]
+  },
+  {
+   "check": "heading-scale",
+   "where": "h2#tVisita \"La oficina, en el centro de Marchamalo\"",
+   "msg": "the text under this h2 reads larger: its letters are 33.0px tall (x-height, 64px) against the heading's 33.0px (x-height, 64px)",
+   "fix": "set the heading larger than the text under it, or that text smaller: the heading reads first",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "heading-scale"
+   ],
+   "wheres": [
+    "h2#tVisita \"La oficina, en el centro de Marchamalo\""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "div.wrap > div.sec-cab > div > p.entradilla \"Matrícula, prácticas sueltas y bonos de \"",
+   "msg": "body text in #56635d on #f6f4ee reads 5.72:1 (needs 7:1); 4 like it, like \"La matrícula incluye t\", \"De lunes a viernes de \", \"Pregunta precios, matr\"",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "div.wrap > div.sec-cab > div > p.entradilla \"Matrícula, prácticas sueltas y bonos de \""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "article#tarifa > div.tarifa-txt > p.nota \"Coches de hasta 3.500 kg y 9 plazas, y r\"",
+   "msg": "body text in #56635d on #ffffff reads 6.29:1 (needs 7:1); 7 like it, like \"Preparas el teórico (o\", \"Con la matrícula tiene\", \"Con código para pagar \"",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "article#tarifa > div.tarifa-txt > p.nota \"Coches de hasta 3.500 kg y 9 plazas, y r\""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "div.wrap > div.sec-cab > div > p.entradilla \"Elige el permiso y cuántas prácticas cre\"",
+   "msg": "body text in #cbd9d5 on #14513f reads 6.32:1 (needs 7:1); 2 like it, like \"Para trabajar conducie\"",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "div.wrap > div.sec-cab > div > p.entradilla \"Elige el permiso y cuántas prácticas cre\""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "p#calcNota \"Cálculo orientativo: el número de prácti\"",
+   "msg": "body text in #c4d4cf on #14513f reads 5.98:1 (needs 7:1)",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "p#calcNota \"Cálculo orientativo: el número de prácti\""
+   ]
+  },
+  {
+   "check": "photo-upscale",
+   "where": "section#visita > div.wrap.visita > div.foto-marco > img \"img: Casa Consistorial de Marchamalo, en\"",
+   "msg": "photo-f45511473-960.webp: 720x540 shown at 564x787, blown up 1.46x",
+   "fix": "use a source at least as wide as the picture is shown (twice that for sharp screens)",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "photo-upscale"
+   ],
+   "wheres": [
+    "section#visita > div.wrap.visita > div.foto-marco > img \"img: Casa Consistorial de Marchamalo, en\""
+   ]
+  },
+  {
+   "check": "section-tile",
+   "where": "section#profesionales \"Camión, autobús, remolques, CAP y ADR\"",
+   "msg": "the section is 762px tall (0.85 screens at 1440x900), shorter than the screen: its tile (the screen from its top) shows 688px of it and 139px of the next section (\"Un asistente que contesta mien\"), its text \"WHATSAPP A CUALQUIER HORA\" on screen",
+   "fix": "set every section after the hero to one screen or two (height: calc(var(--h,1) * 100vh)) and fit its content above --padb",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-tile"
+   ],
+   "wheres": [
+    "section#profesionales \"Camión, autobús, remolques, CAP y ADR\""
+   ]
+  },
+  {
+   "check": "section-tile",
+   "where": "section#preguntas \"Lo que más nos preguntáis\"",
+   "msg": "the section is 979px tall (1.09 screens at 1440x900), not one screen or two: the screen one screen on from its top (scroll 8100px) shows 6px of it and 821px of the next section, its heading \"La oficina, en el centro de Ma\" on screen",
+   "fix": "set every section after the hero to one screen or two (height: calc(var(--h,1) * 100vh)) and fit its content above --padb",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-tile"
+   ],
+   "wheres": [
+    "section#preguntas \"Lo que más nos preguntáis\""
+   ]
+  },
+  {
+   "check": "focus-visible",
+   "where": "a.saltar \"Saltar al contenido\"",
+   "msg": "Tab stop 1, a \"Saltar al contenido\": its focus change is faint: 1.69:1 against the ground, 3:1 needed",
+   "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-visible"
+   ],
+   "wheres": [
+    "a.saltar \"Saltar al contenido\""
+   ]
+  },
+  {
+   "check": "focus-visible",
+   "where": "header#cab > div.wrap > a.marca \"Autoescuela Trofeo, inicio\"",
+   "msg": "Tab stop 2, a \"Autoescuela Trofeo, inicio\": its focus change is faint: 1.69:1 against the ground, 3:1 needed",
+   "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-visible"
+   ],
+   "wheres": [
+    "header#cab > div.wrap > a.marca \"Autoescuela Trofeo, inicio\""
+   ]
+  },
+  {
+   "check": "focus-visible",
+   "where": "nav#nav > a:nth-of-type(1) \"Tarifas\"",
+   "msg": "Tab stop 3, a \"Tarifas\": its focus change is faint: 1.69:1 against the ground, 3:1 needed",
+   "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-visible"
+   ],
+   "wheres": [
+    "nav#nav > a:nth-of-type(1) \"Tarifas\""
+   ]
+  },
+  {
+   "check": "focus-visible",
+   "where": "nav#nav > a:nth-of-type(2) \"Calculadora\"",
+   "msg": "Tab stop 4, a \"Calculadora\": its focus change is faint: 1.69:1 against the ground, 3:1 needed",
+   "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-visible"
+   ],
+   "wheres": [
+    "nav#nav > a:nth-of-type(2) \"Calculadora\""
+   ]
+  },
+  {
+   "check": "hero-enter",
+   "where": "main#principal > section.hero",
+   "msg": "the hero does not enter on load: no head line setting html.m-enter (motion.md, The hero's entrance)",
+   "fix": "put data-enter on the hero <section> and keep the head line from starter.html that sets html.m-enter",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "hero-enter"
+   ],
+   "wheres": [
+    "main#principal > section.hero"
+   ]
+  },
+  {
+   "check": "moment-none",
+   "where": "(the page)",
+   "msg": "a place page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+   "fix": "deal one (moments.mjs pick --page place --photo) and mount it in its own section",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "moment-none"
+   ],
+   "wheres": [
+    "(the page)"
+   ]
+  },
+  {
+   "check": "hero-screen",
+   "where": "main#principal > section.hero \"Autoescuela en Marchamalo · Guadalajara \"",
+   "msg": "the hero ends at 939px on a 900px screen, 39px below the fold: it ends at the fold, 1px either way (SR-1)",
+   "fix": "make the hero exactly one screen (height: 100svh, its content fitted inside), never taller or shorter",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "hero-screen"
+   ],
+   "wheres": [
+    "main#principal > section.hero \"Autoescuela en Marchamalo · Guadalajara \""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "footer.pie \"TrofeoAutoescuela · Marchamalo Carnet de\"",
+   "msg": "the section is 536px tall (0.6 screens), 364px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+   "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "footer.pie \"TrofeoAutoescuela · Marchamalo Carnet de\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "section#tarifas \"Permisos y tarifas Lo que cuesta cada ca\"",
+   "msg": "the section is 1255px tall (1.4 screens), 355px over one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+   "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "section#tarifas \"Permisos y tarifas Lo que cuesta cada ca\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "section#como-funciona \"Cómo funciona Del primer test al carnet,\"",
+   "msg": "the section is 736px tall (0.8 screens), 164px short of one screen (900px): every section after the hero is one screen or two, 2px either way (and 8 more like it: \"Empieza hoy El carnet em\", \"Permisos profesionales C\", \"Dónde estamos La oficina\") (SR-2)",
+   "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "section#como-funciona \"Cómo funciona Del primer test al carnet,\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "section#calculadora \"Calculadora del carnet ¿Cuánto te va a c\"",
+   "msg": "the section starts at 2194px, 394px below the screen grid (2 x 900px): sections start on whole screens (SR-2)",
+   "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "section#calculadora \"Calculadora del carnet ¿Cuánto te va a c\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "section#teorico \"El teórico Clases en el aula y tests en \"",
+   "msg": "the section starts at 3813px, 213px below the screen grid (4 x 900px): sections start on whole screens (and 8 more like it: \"Empieza hoy El carnet em\", \"Permisos profesionales C\", \"Prácticas y vehículos Si\") (SR-2)",
+   "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "section#teorico \"El teórico Clases en el aula y tests en \""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "main#principal",
+   "msg": "the page is 11.6 screens long (10443px on a 900px screen): a place page runs 3 to 6 screens (over 7 FAIL) (SR-2)",
+   "fix": "keep a place page at 3 to 6 screens: merge a short block into the section above, or cut a section",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "main#principal"
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "section#tarifas \"Permisos y tarifas Lo que cuesta cada ca\"",
+   "msg": "the screen at scroll 1800px (stride 2) shows 321px of section 2 and the content of 2 sections, over 24px each beside section 3: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+   "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section"
+   ],
+   "wheres": [
+    "section#tarifas \"Permisos y tarifas Lo que cuesta cada ca\""
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "section#calculadora \"Calculadora del carnet ¿Cuánto te va a c\"",
+   "msg": "the screen at scroll 2700px (stride 3) shows 304px of section 3 and the content of 2 sections, over 24px each beside section 4: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+   "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section"
+   ],
+   "wheres": [
+    "section#calculadora \"Calculadora del carnet ¿Cuánto te va a c\""
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "main#principal > section.cierre \"Empieza hoy El carnet empieza con un «ho\"",
+   "msg": "the screen at scroll 9543px (the top of section 12) shows 291px of section 11 and the content of 2 sections, over 24px each beside section 12: a screen shows one section (another may peek 8px, 24px WARN) (and 11 more like it: scroll 3077px, scroll 9164px, scroll 3600px) (SR-4)",
+   "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section"
+   ],
+   "wheres": [
+    "main#principal > section.cierre \"Empieza hoy El carnet empieza con un «ho\""
+   ]
+  },
+  {
+   "check": "one-heading",
+   "where": "h2#tComo \"Del primer test al carnet, en cuatro pas\"",
+   "msg": "headings of two sections show whole on one screen at 9 of 191 scroll positions (4.7%; at scroll 2450, 2500, 2550, 2600px), here with \"1104,05 €\": at most 3% on a desktop (SR-5)",
+   "fix": "make the sections one screen tall so their headings sit a screen apart and two never share one",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-heading"
+   ],
+   "wheres": [
+    "h2#tComo \"Del primer test al carnet, en cuatro pas\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "a.saltar \"Saltar al contenido\"",
+   "msg": "a <a> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "a.saltar \"Saltar al contenido\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "header#cab \"TrofeoAutoescuela · Marchamalo Tarifas C\"",
+   "msg": "a <header> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "header#cab \"TrofeoAutoescuela · Marchamalo Tarifas C\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "footer.pie \"TrofeoAutoescuela · Marchamalo Carnet de\"",
+   "msg": "a <footer> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (and 4 more like it: \"¿Te ayudo con el carnet?\", \"Manos de un alumno al vo\", \"Autoescuela en Marchamal\") (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "footer.pie \"TrofeoAutoescuela · Marchamalo Carnet de\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "article#tarifa > div.tarifa-txt > h3 \"Permiso B (coche)\"",
+   "msg": "4 text blocks start on a left line at x 779, 659px from the container's left: text starts on the container's left, or on one split line (x 630, 732, 834) (also \"Coches de hasta 3.500 kg y 9 pla\", \"290 €matrícula\", \"290 €\") (SR-6)",
+   "fix": "start the text on the container's left, or on the one split line every split shares",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "article#tarifa > div.tarifa-txt > h3 \"Permiso B (coche)\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "div.calc > div.calc-total > div.suma > span \"Total aproximado\"",
+   "msg": "2 text blocks start on a left line at x 749, 629px from the container's left: text starts on the container's left, or on one split line (x 630, 732, 834) (also \"Cálculo orientativo: el número d\") (SR-6)",
+   "fix": "start the text on the container's left, or on the one split line every split shares",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "div.calc > div.calc-total > div.suma > span \"Total aproximado\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "main#principal > section.hero > div.wrap > p.antetitulo \"Autoescuela en Marchamalo · Guadalajara\"",
+   "msg": "11 text blocks start on a left line at x 156, 36px from the container's left: text starts on the container's left, or on one split line (x 630, 732, 834) (also \"Permisos y tarifas\", \"Calculadora del carnet\", \"Cómo funciona\") (and 1 more like it: x 137) (SR-6)",
+   "fix": "start the text on the container's left, or on the one split line every split shares",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "main#principal > section.hero > div.wrap > p.antetitulo \"Autoescuela en Marchamalo · Guadalajara\""
+   ]
+  },
+  {
+   "check": "split-pair",
+   "where": "section#teorico > div.wrap.doble \"El teórico Clases en el aula y tests en \"",
+   "msg": "the two columns of the split start 167px apart at the top (centred on each other): a split's columns are top-aligned, 8px either way (SR-8)",
+   "fix": "top-align both columns of the split (align-items: start)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "split-pair"
+   ],
+   "wheres": [
+    "section#teorico > div.wrap.doble \"El teórico Clases en el aula y tests en \""
+   ]
+  },
+  {
+   "check": "split-pair",
+   "where": "section#asistente > div.wrap.asistente \"WhatsApp a cualquier hora Un asistente q\"",
+   "msg": "the two columns of the split start 63px apart at the top: a split's columns are top-aligned, 8px either way (SR-8)",
+   "fix": "top-align both columns of the split (align-items: start)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "split-pair"
+   ],
+   "wheres": [
+    "section#asistente > div.wrap.asistente \"WhatsApp a cualquier hora Un asistente q\""
+   ]
+  },
+  {
+   "check": "split-pair",
+   "where": "article#tarifa \"Permiso B (coche) Coches de hasta 3.500 \"",
+   "msg": "the two columns of the split start 44px apart at the top (centred on each other): a split's columns are top-aligned, 8px either way (and 1 more like it: \"Preguntas frecuentes Lo \") (SR-8)",
+   "fix": "top-align both columns of the split (align-items: start)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "split-pair"
+   ],
+   "wheres": [
+    "article#tarifa \"Permiso B (coche) Coches de hasta 3.500 \""
+   ]
+  },
+  {
+   "check": "split-pair",
+   "where": "section#preguntas > div.wrap.preguntas \"Preguntas frecuentes Lo que más nos preg\"",
+   "msg": "the split's columns are off the page's one pair of lines: its right column starts at x 643, the first split's at 735; its right column starts at x 643, on none of the split lines 732 (k=6) (SR-8)",
+   "fix": "start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "split-pair"
+   ],
+   "wheres": [
+    "section#preguntas > div.wrap.preguntas \"Preguntas frecuentes Lo que más nos preg\""
+   ]
+  },
+  {
+   "check": "heading-scale",
+   "where": "b#calcTotal \"1104,05 €\"",
+   "msg": "the figure \"1104,05 €\" is set at 56px, larger than the h1 (52px)",
+   "fix": "set figures below the h1: a stat reads as data, not as the headline",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "heading-scale"
+   ],
+   "wheres": [
+    "b#calcTotal \"1104,05 €\""
+   ]
+  },
+  {
+   "check": "off-grid",
+   "where": "div#acordeon > details:nth-of-type(1) > summary \"¿Cuánto se tarda en sacar el carnet?\"",
+   "msg": "left edge at 24px, 4px off the page margin at 20px (101 elements); 11 more in this section off the grid too (summary at 24px, summary at 24px, summary at 24px, summary at 24px, ...)",
+   "fix": "move it onto the page margin, or the column edge its section uses",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "off-grid"
+   ],
+   "wheres": [
+    "div#acordeon > details:nth-of-type(1) > summary \"¿Cuánto se tarda en sacar el carnet?\""
+   ]
+  },
+  {
+   "check": "photo-upscale",
+   "where": "main#principal > section.hero > img.hero-foto \"img: Manos de un alumno al volante, en l\"",
+   "msg": "photo-f147385625-960.webp: 389x261 shown at 390x839, blown up 3.21x",
+   "fix": "use a source at least as wide as the picture is shown (twice that for sharp screens)",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "photo-upscale"
+   ],
+   "wheres": [
+    "main#principal > section.hero > img.hero-foto \"img: Manos de un alumno al volante, en l\""
+   ]
+  },
+  {
+   "check": "photo-upscale",
+   "where": "main#principal > section.cierre > img \"img: photo-f75370797-500.webp\"",
+   "msg": "photo-f75370797-500.webp: 390x292 shown at 390x693, blown up 2.37x",
+   "fix": "use a source at least as wide as the picture is shown (twice that for sharp screens)",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "photo-upscale"
+   ],
+   "wheres": [
+    "main#principal > section.cierre > img \"img: photo-f75370797-500.webp\""
+   ]
+  },
+  {
+   "check": "off-viewport",
+   "where": "header#cab > div.wrap > button#menuBoton",
+   "msg": "at 320px wide it runs 9px past the screen's right edge (the page is 329px wide and scrolls sideways)",
+   "fix": "keep it inside the screen at this width: let it shrink, wrap or stack",
+   "widths": [
+    320
+   ],
+   "from": "consistency",
+   "ids": [
+    "off-viewport"
+   ],
+   "wheres": [
+    "header#cab > div.wrap > button#menuBoton"
+   ]
+  }
+ ],
+ "waived": [],
+ "warnCount": 36,
+ "at": "2026-12-06T17:30:41.514Z"
+}
