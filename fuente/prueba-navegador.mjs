@@ -77,6 +77,8 @@ try {
   await js(`(() => { const r = document.getElementById('calcPracticas'); r.value = 5; r.dispatchEvent(new Event('input')); })()`);
   ok(t20 !== await js(`document.getElementById('calcTotal').textContent`), 'la calculadora cambia con las prácticas');
   ok(await js(`document.querySelectorAll('#acordeon details').length`) >= 8, 'hay preguntas frecuentes de la ficha');
+  ok(await js(`document.querySelectorAll('#tablaPrecios tbody tr').length`) === await js(`document.querySelectorAll('#selector button').length`), 'la tabla compara todos los permisos');
+  ok(!/\s\.\s|^\.$/m.test(await js(`document.getElementById('pro').innerText`)), 'las tarjetas profesionales no tienen líneas vacías («.»)');
   ok(await js(`document.querySelectorAll('#pro .pro-tarjeta').length`) >= 3, 'permisos profesionales pintados');
   ok(/google\.com\/maps/.test(await js(`document.getElementById('comoLlegar').href + document.getElementById('opLeer').href`)), 'cómo llegar y opiniones enlazan a Google Maps');
   ok(/(Abierta|Cerrada) ahora/.test(await js(`document.getElementById('horas').innerText`)), 'el horario dice si la oficina está abierta ahora');

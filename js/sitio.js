@@ -74,6 +74,9 @@
     document.getElementById('calculadora').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   });
   pintarTarifa();
+  // tabla con todos los permisos (los bonos con su precio calculado igual que en la tarjeta)
+  const b10 = bonos.find((b) => b.practicas === 10) || bonos[0]; const b20 = bonos.find((b) => b.practicas === 20) || bonos[1];
+  $('tablaPrecios').querySelector('tbody').innerHTML = lista.map((p) => `<tr><th scope="row">${esc(p.corto)}</th><td>${euros(p.matricula)}</td><td>${euros(p.practica)}${p.practicaMoto ? ` · moto ${euros(p.practicaMoto)}` : ''}</td><td>${!p.combinado && b10 ? euros(precioBono(p, b10)) : '—'}</td><td>${!p.combinado && b20 ? euros(precioBono(p, b20)) : '—'}</td><td>${p.edad} años</td></tr>`).join('');
   $('avisoPrecios').innerHTML = `La matrícula incluye ${esc(A.matriculaIncluye)}.${A.preciosNota ? ` <b>Precios ${esc(A.preciosNota)}</b>: confírmalos en la oficina o por WhatsApp.` : ''}`;
 
   // ---------------------------------------------------------------- calculadora
@@ -109,10 +112,18 @@
 
   // ---------------------------------------------------------------- cómo funciona
   const TITULOS = ['Te matriculas', 'Apruebas el teórico', 'Haces las prácticas', 'Te presentamos al examen'];
-  $('pasos').innerHTML = (A.proceso || []).map((t, i) => `<li class="paso"><h3>${esc(TITULOS[i] || `Paso ${i + 1}`)}</h3><p>${esc(t)}.</p></li>`).join('');
+  // textos de la web (más concretos que los del bot, que los dice en una línea); si la ficha tiene otro proceso, se usa el suyo
+  const PASOS = [
+    'Por WhatsApp en cuatro preguntas o en la oficina. Desde ese día tienes el teórico online.',
+    'Tests ilimitados en el móvil y clases en el aula. Cuando vas preparado, te presentamos en Tráfico.',
+    'Con tu profesor de siempre, por las calles donde te examinarás. Las reservas tú por WhatsApp.',
+    'Cuando tu profesor te ve listo. Si no sale a la primera, la tasa incluye una segunda convocatoria.',
+  ];
+  const textos = (A.proceso || []).length === 4 ? PASOS : (A.proceso || []).map((t) => `${t}.`);
+  $('pasos').innerHTML = textos.map((t, i) => `<li class="paso"><h3>${esc(TITULOS[i] || `Paso ${i + 1}`)}</h3><p>${esc(t)}</p></li>`).join('');
 
   // ---------------------------------------------------------------- teórico
-  $('horarioAula').querySelector('tbody').innerHTML = (A.teorico?.horario || []).map((c) => `<tr><td>${DIAS[c.dia]}</td><td>${sin0(c.hora)} – ${sin0(c.fin)}</td><td>${esc(c.tema)}</td></tr>`).join('');
+  $('horarioAula').querySelector('tbody').innerHTML = (A.teorico?.horario || []).map((c) => `<tr${c.dia === new Date().getDay() ? ' class="hoy"' : ''}><td>${DIAS[c.dia]}${c.dia === new Date().getDay() ? ' <span class="pastilla-hoy">Hoy</span>' : ''}</td><td>${sin0(c.hora)} – ${sin0(c.fin)}</td><td>${esc(c.tema)}</td></tr>`).join('');
 
   // ---------------------------------------------------------------- prácticas y flota
   const P = A.practicas;
@@ -127,7 +138,7 @@
   }).join('');
 
   // ---------------------------------------------------------------- profesionales
-  $('pro').innerHTML = (A.otrosPermisos || []).map((o) => `<button class="pro-tarjeta" type="button" data-chat data-texto="${esc(`Información sobre el ${o.nombre}`)}"><span class="cod">${esc(o.id)}</span><h3>${esc(o.corto || o.nombre)}</h3><p>${esc(o.texto.split('. ')[0].replace(/.+$/, ''))}.</p>${o.edad ? `<p>Desde los ${o.edad} años.</p>` : ''}<span class="mas">Pedir precio y fechas →</span></button>`).join('');
+  $('pro').innerHTML = (A.otrosPermisos || []).map((o) => `<button class="pro-tarjeta" type="button" data-chat data-texto="${esc(`Información sobre el ${o.nombre}`)}"><span class="cod">${esc(o.id)}</span><h3>${esc(o.corto || o.nombre)}</h3><p>${esc(o.texto.split('. ')[0].replace(/\.+$/, ''))}.</p>${o.edad ? `<p>Desde los ${o.edad} años.</p>` : ''}<span class="mas">Pedir precio y fechas →</span></button>`).join('');
 
   // ---------------------------------------------------------------- el móvil del asistente (una conversación de ejemplo que se repite)
   const pB = permiso('B') || A.permisos[0];
@@ -202,5 +213,6 @@
   });
 
   // ---------------------------------------------------------------- pie
+  $('pieHorario').textContent = (A.apertura || [])[0] || '';
   $('piePermisos').innerHTML = [...lista.filter((p) => !p.combinado).map((p) => [p.corto, '#tarifas']), ...(A.otrosPermisos || []).map((o) => [o.corto || o.nombre, '#profesionales'])].map(([x, h]) => `<li><a href="${h}">${esc(x)}</a></li>`).join('');
 })();

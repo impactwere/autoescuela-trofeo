@@ -72,6 +72,10 @@
       <div class="selector" id="selector" role="group" aria-label="Elige un permiso"></div>
       <article class="tarifa" id="tarifa" aria-live="polite"></article>
       <p class="aviso-precios" id="avisoPrecios"></p>
+      <details class="comparar">
+        <summary>Comparar todos los permisos en una tabla</summary>
+        <div class="tabla-scroll"><table id="tablaPrecios"><thead><tr><th scope="col">Permiso</th><th scope="col">Matrícula</th><th scope="col">Práctica</th><th scope="col">Bono 10</th><th scope="col">Bono 20</th><th scope="col">Edad</th></tr></thead><tbody></tbody></table></div>
+      </details>
     </div>
   </section>
 
@@ -267,13 +271,14 @@
       <ul>
         <li><a id="pieMapa" href="https://www.google.com/maps/search/?api=1&query=Autoescuela+Trofeo+Marchamalo" target="_blank" rel="noopener">C/ Profesor Eugenio Golbano, Marchamalo</a></li>
         <li><a id="pieOpiniones" href="https://www.google.com/maps/search/?api=1&query=Autoescuela+Trofeo+Marchamalo" target="_blank" rel="noopener">Opiniones en Google</a></li>
-        <li><button class="enlace" type="button" data-chat style="color:inherit;border:0;background-color:transparent;padding:0">WhatsApp: escríbenos</button></li>
+        <li id="pieHorario"></li>
+        <li><button class="pie-boton" type="button" data-chat>WhatsApp: escríbenos</button></li>
         <li><a href="panel/">Panel de la oficina</a></li>
       </ul>
     </div>
     <div class="pie-fin">
       <span>Propuesta de <a href="https://impactwere.github.io/" target="_blank" rel="noopener">ImpactWere</a> para Autoescuela Trofeo · precios orientativos · el chat es una demostración con datos inventados</span>
-      <span id="creditos">Fotos de Wikimedia Commons: Eric (CC BY 2.0), Jialxv, Oilisab y John Torcasio (CC BY-SA 4.0), jacilluch (CC BY-SA 2.0), Yinan Chen y U.S. Space Force (dominio público)</span>
+      <span id="creditos">Fotos de Wikimedia Commons: Eric (CC BY 2.0), Jialxv, Oilisab y John Torcasio (CC BY-SA 4.0), jacilluch (CC BY-SA 2.0), Yinan Chen y U.S. Space Force (dominio público); algunas recortadas o retocadas</span>
     </div>
   </div>
 </footer>
