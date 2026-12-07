@@ -121,6 +121,11 @@
     if (window.BOT) await leer();
   }
   $('chatCerrar').onclick = cerrar;
+  // empezar de nuevo: un número nuevo para el visitante (la alumna de prueba no se borra)
+  $('chatNuevo').onclick = () => {
+    if (comoAlumna) { cambiar(false); return; }
+    localStorage.removeItem(CLAVE_TEL); tel = ''; mensajes = []; huella = ''; pintar(); $('chatTexto').focus();
+  };
   $('chat').addEventListener('keydown', (e) => { if (e.key === 'Escape' && !document.querySelector('.hoja')) cerrar(); });
   $('chatCambia').onclick = () => cambiar(!comoAlumna);
   document.addEventListener('click', (e) => {

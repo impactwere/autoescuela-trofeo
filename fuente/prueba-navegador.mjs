@@ -111,6 +111,8 @@ try {
   r = await decir('tenéis buenas opiniones?');
   ok(/opiniones/i.test(r) && !/\d,\d ★/.test(r), 'opiniones: enlace a Google y ninguna nota inventada');
 
+  await js(`document.getElementById('chatNuevo').click()`);
+  ok(await hasta(`document.querySelectorAll('#chatMsgs .cm').length === 1 && !localStorage.getItem('trofeo-web-tel')`, 4000), '«Empezar de nuevo» deja el chat limpio con un número nuevo');
   console.log('Chat como alumna');
   await js(`document.getElementById('chatCambia').click()`);
   await espera(600);
