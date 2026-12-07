@@ -176,6 +176,7 @@
     ['psicotecnico', '¿Necesito el psicotécnico?'], ['suspenso', '¿Y si suspendo?'], ['automatico', '¿Tenéis coche automático?'],
     ['recoger', '¿Me recogéis para las prácticas?'], ['lugar_examen', '¿Dónde son los exámenes?'], ['traslado', 'Vengo de otra autoescuela'],
     ['teorico_aprobado', 'Ya tengo el teórico aprobado'], ['pago_metodo', '¿Cómo se paga?'], ['idioma', '¿Puedo examinarme en otro idioma?'],
+    ['cita_oficina', '¿Hace falta cita para ir a la oficina?'],
   ];
   $('acordeon').innerHTML = PREG.map(([id, q]) => { const f = A.faqs.find((x) => x.id === id); return f ? `<details><summary>${esc(q)}</summary><p class="resp">${fmt(f.texto)}</p></details>` : ''; }).join('');
 
