@@ -213,11 +213,28 @@
         <p class="direccion">C/ Profesor Eugenio Golbano<small>Marchamalo · a 10 minutos de Guadalajara</small></p>
         <div class="horas" id="horas"></div>
         <div class="acciones">
-          <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Autoescuela+Trofeo+Calle+Profesor+Eugenio+Golbano+Marchamalo" target="_blank" rel="noopener">Cómo llegar</a>
+          <a class="btn" id="comoLlegar" href="https://www.google.com/maps/search/?api=1&query=Autoescuela+Trofeo+Calle+Profesor+Eugenio+Golbano+Marchamalo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Cómo llegar</a>
           <button class="btn btn-linea" type="button" data-chat data-texto="Quiero hablar con la oficina">Hablar con la oficina</button>
         </div>
+        <div class="opiniones" id="opiniones">
+          <img src="assets/iconos/google.svg" alt="" width="40" height="40" loading="lazy">
+          <div class="op-txt">
+            <b>Opiniones en Google</b>
+            <span id="opNota">Lee lo que cuentan quienes ya se sacaron el carnet con nosotros.</span>
+          </div>
+          <div class="op-acc">
+            <a class="enlace" id="opLeer" href="https://www.google.com/maps/search/?api=1&query=Autoescuela+Trofeo+Marchamalo" target="_blank" rel="noopener">Leer opiniones</a>
+            <a class="enlace" id="opEscribir" href="https://www.google.com/maps/search/?api=1&query=Autoescuela+Trofeo+Marchamalo" target="_blank" rel="noopener">Dejar la tuya</a>
+          </div>
+        </div>
       </div>
-      <div class="foto-marco"><img src="assets/img/photo-f45511473.webp" srcset="assets/img/photo-f45511473-500.webp 500w, assets/img/photo-f45511473-960.webp 960w, assets/img/photo-f45511473.webp 1400w" sizes="(max-width: 980px) 100vw, 50vw" alt="Casa Consistorial de Marchamalo, en el centro del pueblo" width="960" height="720" loading="lazy"></div>
+      <div class="mapa" id="mapa">
+        <img src="assets/img/photo-f45511473.webp" srcset="assets/img/photo-f45511473-500.webp 500w, assets/img/photo-f45511473-960.webp 960w, assets/img/photo-f45511473.webp 1400w" sizes="(max-width: 980px) 100vw, 50vw" alt="Casa Consistorial de Marchamalo, en el centro del pueblo" width="960" height="720" loading="lazy">
+        <div class="mapa-velo">
+          <button class="btn btn-oro" type="button" id="verMapa"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Ver el mapa aquí</button>
+          <small>Se abre Google Maps dentro de la página</small>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -248,7 +265,8 @@
     <div>
       <h3>Contacto</h3>
       <ul>
-        <li>C/ Profesor Eugenio Golbano, Marchamalo</li>
+        <li><a id="pieMapa" href="https://www.google.com/maps/search/?api=1&query=Autoescuela+Trofeo+Marchamalo" target="_blank" rel="noopener">C/ Profesor Eugenio Golbano, Marchamalo</a></li>
+        <li><a id="pieOpiniones" href="https://www.google.com/maps/search/?api=1&query=Autoescuela+Trofeo+Marchamalo" target="_blank" rel="noopener">Opiniones en Google</a></li>
         <li><button class="enlace" type="button" data-chat style="color:inherit;border:0;background-color:transparent;padding:0">WhatsApp: escríbenos</button></li>
         <li><a href="panel/">Panel de la oficina</a></li>
       </ul>
@@ -284,7 +302,7 @@
 </div>
 <button class="chat-flotante" id="chatFlotante" type="button" data-chat aria-label="Abrir el chat de WhatsApp de Autoescuela Trofeo"><span class="aviso">¿Te ayudo con el carnet? 🚗</span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg></button>
 
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.2 1.2z"/></symbol></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-pin" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol><symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.2 1.2z"/></symbol></svg>
 
 <script src="js/datos-autoescuela.js"></script>
 <script src="js/sitio.js"></script>

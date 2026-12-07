@@ -164,9 +164,42 @@
   $('acordeon').innerHTML = PREG.map(([id, q]) => { const f = A.faqs.find((x) => x.id === id); return f ? `<details><summary>${esc(q)}</summary><p class="resp">${fmt(f.texto)}</p></details>` : ''; }).join('');
 
   // ---------------------------------------------------------------- horario de la oficina (con el día de hoy marcado)
-  const hoy = new Date().getDay();
-  const filas = [1, 2, 3, 4, 5, 6, 0].map((d) => { const t = A.horarioOficina[d] || []; return `<div${d === hoy ? ' class="hoy"' : ''}><span>${DIAS[d]}</span><span>${t.length ? t.map(([a, b]) => `${sin0(a)} – ${sin0(b)}`).join(' · ') : 'Cerrado'}</span></div>`; });
-  $('horas').innerHTML = filas.join('');
+  // Días seguidos con el mismo horario van en una fila («Lunes a viernes»); encima, si está abierta ahora.
+  const ahora = new Date(); const hoy = ahora.getDay();
+  const tramos = (d) => A.horarioOficina[d] || [];
+  const txtTramos = (t) => (t.length ? t.map(([a, b]) => `${sin0(a)} a ${sin0(b)}`).join(' y ') : 'Cerrado');
+  const grupos = [];
+  for (const d of [1, 2, 3, 4, 5, 6, 0]) { const k = txtTramos(tramos(d)); const g = grupos.at(-1); if (g && g.k === k) g.dias.push(d); else grupos.push({ k, dias: [d] }); }
+  const nombreGrupo = (ds) => (ds.length === 1 ? DIAS[ds[0]] : ds.length === 2 && ds[0] === 6 ? 'Sábados y domingos' : `${DIAS[ds[0]]} a ${DIAS[ds.at(-1)].toLowerCase()}`);
+  const min = (h) => { const [a, b] = h.split(':').map(Number); return a * 60 + b; };
+  const m = ahora.getHours() * 60 + ahora.getMinutes();
+  const abierta = tramos(hoy).some(([a, b]) => m >= min(a) && m < min(b));
+  let proxima = '';
+  if (!abierta) {
+    for (let i = 0; i < 8 && !proxima; i++) {
+      const d = (hoy + i) % 7; const t = tramos(d).find(([a]) => i > 0 || min(a) > m);
+      if (t) proxima = `abre ${i === 0 ? 'hoy' : i === 1 ? 'mañana' : `el ${DIAS[d].toLowerCase()}`} a las ${sin0(t[0])}`;
+    }
+  }
+  const cierra = abierta ? tramos(hoy).find(([a, b]) => m >= min(a) && m < min(b))[1] : '';
+  $('horas').innerHTML = `<p class="estado-oficina ${abierta ? 'si' : 'no'}"><i aria-hidden="true"></i>${abierta ? `Abierta ahora · cierra a las ${sin0(cierra)}` : `Cerrada ahora${proxima ? ` · ${proxima}` : ''}`}</p>`
+    + grupos.map((g) => `<div${g.dias.includes(hoy) ? ' class="hoy"' : ''}><span>${nombreGrupo(g.dias)}</span><span>${g.k}</span></div>`).join('');
+
+  // ---------------------------------------------------------------- mapa y opiniones (enlaces de la ficha)
+  // El mapa de Google solo se carga al pulsar (antes no se pide nada a Google). La nota de Google solo
+  // aparece si la ficha trae una real (valoracion.nota): nunca se inventa.
+  if (A.mapa) for (const id of ['comoLlegar', 'pieMapa']) $(id).href = A.mapa;
+  const resenas = A.resenas || A.mapa;
+  if (resenas) for (const id of ['opLeer', 'opEscribir', 'pieOpiniones']) $(id).href = resenas;
+  if (A.valoracion && A.valoracion.nota) {
+    const n = Number(A.valoracion.nota);
+    $('opNota').innerHTML = `<span class="estrellas" style="--nota:${(n / 5) * 100}%" aria-hidden="true">★★★★★</span> <b>${String(n).replace('.', ',')}</b> de 5${A.valoracion.total ? ` · ${A.valoracion.total} opiniones` : ''}`;
+  }
+  $('verMapa').addEventListener('click', () => {
+    const m = $('mapa');
+    m.innerHTML = `<iframe src="${A.mapaEmbed}" title="Mapa de Google con la oficina de ${esc(A.nombre)}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe><a class="mapa-abrir" href="${A.mapa}" target="_blank" rel="noopener">Abrir en Google Maps ↗</a>`;
+    m.classList.add('abierto');
+  });
 
   // ---------------------------------------------------------------- pie
   $('piePermisos').innerHTML = [...lista.filter((p) => !p.combinado).map((p) => [p.corto, '#tarifas']), ...(A.otrosPermisos || []).map((o) => [o.corto || o.nombre, '#profesionales'])].map(([x, h]) => `<li><a href="${h}">${esc(x)}</a></li>`).join('');

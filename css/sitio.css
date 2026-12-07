@@ -222,12 +222,33 @@ p{margin:0}
 /* ---------- visita */
 .visita{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:stretch}
 .visita-txt{display:flex;flex-direction:column}
-.direccion{margin-top:18px;font:800 italic clamp(40px,5vw,64px)/.95 var(--titular);color:var(--verde)}
+.direccion{margin-top:18px;font:800 italic clamp(32px,3.6vw,48px)/.98 var(--titular);color:var(--verde)}
 .direccion small{display:block;margin-top:8px;font:600 normal 18px/1.3 var(--texto);color:var(--gris)}
 .horas{margin-top:26px;display:grid;gap:4px}
 .horas div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--linea)}
 .horas div.hoy{font-weight:700;color:var(--verde)}
-.visita .foto-marco{aspect-ratio:auto;min-height:420px}
+.estado-oficina{display:inline-flex;align-items:center;gap:8px;margin-bottom:8px;font-weight:700;font-size:15px}
+.estado-oficina i{width:10px;height:10px;border-radius:50%;background:#c2410c;box-shadow:0 0 0 4px rgb(194 65 12 / .15)}
+.estado-oficina.si i{background:#15803d;box-shadow:0 0 0 4px rgb(21 128 61 / .18)}
+.estado-oficina.si{color:#166534}.estado-oficina.no{color:#9a3412}
+.mapa{position:relative;border-radius:calc(var(--r) + 4px);overflow:hidden;background:var(--verde-3);min-height:440px}
+.mapa img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s var(--sale)}
+.mapa:hover img{transform:scale(1.025)}
+.mapa-velo{position:absolute;inset:auto 0 0;display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:24px;background:linear-gradient(to top,rgb(8 32 25 / .85),rgb(8 32 25 / 0))}
+.mapa-velo small{color:#fff;font-size:14px}
+.mapa.abierto{background:#e8eae6}
+.mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.mapa-abrir{position:absolute;right:12px;bottom:12px;padding:10px 14px;border-radius:999px;background:#fff;color:var(--verde);font-weight:700;font-size:15px;box-shadow:0 4px 16px rgb(0 0 0 / .18);text-decoration:none}
+.mapa-abrir:hover{background:var(--papel)}
+.opiniones{margin-top:28px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;align-items:start;padding:18px 20px;border:1px solid var(--linea);border-radius:var(--r);background:#fff}
+.opiniones img{grid-row:span 2}
+.op-txt{display:flex;flex-direction:column;gap:2px}
+.op-txt b{font-size:17px}
+.op-txt span{color:var(--gris);font-size:15px}
+.op-acc{grid-column:2;display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:6px}
+.op-acc .enlace{font-weight:700;color:var(--verde);font-size:15px}
+.estrellas{position:relative;display:inline-block;color:#d8d4c8;letter-spacing:2px}
+.estrellas::before{content:"★★★★★";position:absolute;inset:0;width:var(--nota);overflow:hidden;color:#f2a900}
 
 /* ---------- cierre y pie */
 .cierre{position:relative;color:#fff;background:var(--verde-2);overflow:hidden}
@@ -262,6 +283,7 @@ p{margin:0}
   .flota{grid-template-columns:repeat(2,minmax(0,1fr))}
   .foto-marco{aspect-ratio:16/10}
   .doble .foto-marco{order:-1}
+  .mapa{min-height:360px}
   .pie .wrap{grid-template-columns:1fr 1fr}
 }
 @media (max-width:620px){

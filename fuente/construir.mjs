@@ -62,6 +62,10 @@ const web = {
   tasaDGT: N.tasaDGT, examenExtra: N.examenExtra, duracionPractica: N.duracionPractica, practicas: N.practicas,
   profesores: N.profesores, teorico: N.teorico, documentacion: N.documentacion, proceso: N.proceso,
   faqs: (N.faqs || []).map((f) => ({ id: f.id, texto: f.texto })),
+  // Google Maps y opiniones: enlaces de la ficha; la nota solo si es real (valoracion.nota), nunca inventada
+  mapa: N.mapa || `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${N.nombre}, ${N.direccion}, ${N.ciudad || ''}`)}`,
+  mapaEmbed: `https://www.google.com/maps?q=${encodeURIComponent(`${N.nombre}, ${N.direccion}, ${N.ciudad || ''}`)}&output=embed`,
+  resenas: N.resenas || '', valoracion: N.valoracion && N.valoracion.nota ? N.valoracion : null,
 };
 fs.mkdirSync(path.join(RAIZ, 'js'), { recursive: true });
 fs.writeFileSync(path.join(RAIZ, 'js', 'datos-autoescuela.js'), `/* generado por fuente/construir.mjs a partir de Bot/negocio.json: no editar aquí */\nwindow.AE=${JSON.stringify(web)};\n`);

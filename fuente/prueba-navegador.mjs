@@ -78,6 +78,11 @@ try {
   ok(t20 !== await js(`document.getElementById('calcTotal').textContent`), 'la calculadora cambia con las prácticas');
   ok(await js(`document.querySelectorAll('#acordeon details').length`) >= 8, 'hay preguntas frecuentes de la ficha');
   ok(await js(`document.querySelectorAll('#pro .pro-tarjeta').length`) >= 3, 'permisos profesionales pintados');
+  ok(/google\.com\/maps/.test(await js(`document.getElementById('comoLlegar').href + document.getElementById('opLeer').href`)), 'cómo llegar y opiniones enlazan a Google Maps');
+  ok(/(Abierta|Cerrada) ahora/.test(await js(`document.getElementById('horas').innerText`)), 'el horario dice si la oficina está abierta ahora');
+  ok(!await js(`!!document.querySelector('#mapa iframe')`), 'el mapa de Google no se carga hasta pulsar');
+  await js(`document.getElementById('verMapa').click()`);
+  ok(/google\.com\/maps.*output=embed/.test(await js(`(document.querySelector('#mapa iframe') || {}).src || ''`)), 'al pulsar «Ver el mapa aquí» aparece Google Maps');
 
   console.log('Chat como visitante');
   await js(`document.querySelector('.hero [data-chat]').click()`);
