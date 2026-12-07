@@ -24,6 +24,7 @@ body.chat-abierto .chat-flotante,body.menu-abierto .chat-flotante{opacity:0;poin
 .cm.yo{align-self:flex-end;background:#d9fdd3}
 .cm a{color:#027eb5}
 .cm .h{display:block;text-align:right;font-size:11px;color:#8a9399;margin-top:2px}
+.cm .vistos{font-style:normal;color:#34b7f1;margin-left:4px;letter-spacing:-3px}
 .cm .tag{color:var(--verde);font-size:13px}
 .cm-acc{display:flex;flex-wrap:wrap;gap:6px;max-width:86%}
 .cm-acc button{flex:1 1 auto;min-height:40px;padding:6px 12px;border:0;border-radius:9px;background:#fff;color:#027eb5;font-weight:600;font-size:14.5px;box-shadow:0 1px 1px rgb(0 0 0 / .08);transition:background .15s,transform .15s}

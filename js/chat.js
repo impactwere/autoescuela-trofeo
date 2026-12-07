@@ -18,7 +18,7 @@
   addEventListener('load', () => { (window.requestIdleCallback || setTimeout)(() => { const l = document.createElement('link'); l.rel = 'prefetch'; l.href = 'js/bot.js'; document.head.appendChild(l); }); });
 
   const CLAVE_TEL = 'trofeo-web-tel';
-  const SUG_VISITA = ['¿Cuánto cuesta el carnet?', 'Quiero matricularme', '¿Qué papeles necesito?', '¿Hacéis intensivos?', 'Carnet de moto', '¿Dónde estáis?'];
+  const SUG_VISITA = ['¿Cuánto cuesta el carnet en total?', 'Quiero matricularme', '¿Qué papeles necesito?', '¿Hacéis intensivos?', 'Carnet de moto', '¿Dónde estáis?'];
   const SUG_ALUMNA = ['Reservar práctica', 'Mis prácticas', 'Quiero cambiar mi práctica', 'Mi examen', 'Mi estado', 'Clases de teórico'];
   const ALUMNA = '34611000101'; // Sara, alumna de ejemplo con el teórico aprobado y prácticas (los mismos datos que ve el panel)
   let comoAlumna = sessionStorage.getItem('trofeo-como-alumna') === '1';
@@ -50,7 +50,7 @@
     let acc = '';
     if (!yo && msg.type === 'buttons') acc = `<div class="cm-acc">${(msg.buttons || []).map((b) => `<button type="button" data-id="${esc(b.id)}" data-titulo="${esc(b.title)}" ${m === ultimoBot ? '' : 'disabled'}>${esc(b.title)}</button>`).join('')}</div>`;
     if (!yo && msg.type === 'list') acc = `<div class="cm-acc"><button type="button" data-lista="${esc(m.id)}" ${m === ultimoBot ? '' : 'disabled'}>☰ ${esc(msg.button || 'Ver opciones')}</button></div>`;
-    return `<p class="cm ${yo ? 'yo' : 'el'}">${tag}${fmt(msg.text || msg.titulo || '')}<span class="h">${hora(m.ts)}</span></p>${acc}`;
+    return `<p class="cm ${yo ? 'yo' : 'el'}">${tag}${fmt(msg.text || msg.titulo || '')}<span class="h">${hora(m.ts)}${yo ? '<i class="vistos" aria-label="Leído">✓✓</i>' : ''}</span></p>${acc}`;
   }
   function pintar() {
     const ultimoBot = [...mensajes].reverse().find((m) => m.dir !== 'in');
