@@ -106,6 +106,10 @@ try {
   ok(/A2|moto/i.test(r) && /€/.test(r), 'precios de moto');
   r = await decir('hacéis intensivos?');
   ok(/intensiv/i.test(r), 'pregunta de intensivos');
+  r = await decir('dónde estáis?');
+  ok(/Golbano/.test(r) && await js(`[...document.querySelectorAll('.enlace-chat')].some((a) => /Google Maps/.test(a.textContent) && a.href.includes('google.com/maps'))`), 'la dirección trae un enlace «Abrir en Google Maps»');
+  r = await decir('tenéis buenas opiniones?');
+  ok(/opiniones/i.test(r) && !/\d,\d ★/.test(r), 'opiniones: enlace a Google y ninguna nota inventada');
 
   console.log('Chat como alumna');
   await js(`document.getElementById('chatCambia').click()`);

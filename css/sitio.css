@@ -287,6 +287,9 @@ p{margin:0}
   .pie .wrap{grid-template-columns:1fr 1fr}
 }
 @media (max-width:620px){
+  .hero{height:auto;min-height:calc(100svh - 72px)}
+  .hero .wrap{padding-block:40px 36px}
+  #horarioAula td:nth-child(2){white-space:nowrap}
   body{font-size:16.5px}
   .hero{min-height:calc(100svh - 72px - 68px)}
   .hero::after{background:linear-gradient(0deg,rgb(9 37 29 / .94) 0%,rgb(9 37 29 / .7) 55%,rgb(9 37 29 / .25) 100%)}
@@ -323,3 +326,4 @@ tr.hoy td{background:var(--verde-3)}
 #tablaPrecios thead th{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--gris);background:var(--papel)}
 #tablaPrecios tbody tr:last-child>*{border-bottom:0}
 #tablaPrecios tbody tr:hover{background:var(--verde-3)}
+@media (max-width:620px){#piePermisos{columns:2;column-gap:20px}}

@@ -5,7 +5,7 @@
 (() => {
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  const fmt = (s) => esc(s).replace(/(https?:\/\/[^\s<]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>').replace(/\*([^*\n]+)\*/g, '<b>$1</b>').replace(/_([^_\n]+)_/g, '<i>$1</i>').replace(/\n/g, '<br>');
+  const fmt = (s) => esc(s).replace(/(https?:\/\/[^\s<]+)/g, (u) => `<a class="enlace-chat" href="${u}" target="_blank" rel="noopener">${/maps\.google\.|google\.[a-z.]+\/maps/.test(u) ? '📍 Abrir en Google Maps' : u.replace(/^https?:\/\/(www\.)?/, '').split(/[/?#]/)[0]} ↗</a>`).replace(/\*([^*\n]+)\*/g, '<b>$1</b>').replace(/_([^_\n]+)_/g, '<i>$1</i>').replace(/\n/g, '<br>');
   const hora = (ts) => new Date(ts).toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit' });
 
   // ---------------------------------------------------------------- chat con el bot
