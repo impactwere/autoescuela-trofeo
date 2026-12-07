@@ -155,8 +155,13 @@
   const movil = $('movilMsgs');
   let paso = 0; let temporizador = null;
   const reducido = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // la primera pregunta y su respuesta ya están a la vista (el móvil nunca se ve vacío); el resto se va escribiendo
+  const pinta = ([q, t]) => (q === 'bt' ? `<div class="bt">${t.map((x) => `<span>${esc(x)}</span>`).join('')}</div>` : `<p class="cm ${q === 'yo' ? 'yo' : 'el'}">${fmt(t)}</p>`);
+  const INICIO = 3;
+  const reinicia = () => { movil.innerHTML = guion.slice(0, INICIO).map(pinta).join(''); paso = INICIO; };
+  if (!reducido) reinicia();
   function siguiente() {
-    if (paso >= guion.length) { temporizador = setTimeout(() => { movil.innerHTML = ''; paso = 0; siguiente(); }, 3500); return; }
+    if (paso >= guion.length) { temporizador = setTimeout(() => { reinicia(); temporizador = setTimeout(siguiente, 1700); }, 3500); return; }
     const [quien, t] = guion[paso++];
     movil.insertAdjacentHTML('beforeend', quien === 'bt' ? `<div class="bt">${t.map((x) => `<span>${esc(x)}</span>`).join('')}</div>` : `<p class="cm ${quien === 'yo' ? 'yo' : 'el'}">${fmt(t)}</p>`);
     temporizador = setTimeout(siguiente, quien === 'yo' ? 900 : 1700);

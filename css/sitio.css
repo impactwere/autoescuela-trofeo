@@ -327,3 +327,4 @@ tr.hoy td{background:var(--verde-3)}
 #tablaPrecios tbody tr:last-child>*{border-bottom:0}
 #tablaPrecios tbody tr:hover{background:var(--verde-3)}
 @media (max-width:620px){#piePermisos{columns:2;column-gap:20px}}
+
