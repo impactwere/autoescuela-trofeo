@@ -1,5 +1,5 @@
 // El bot de la autoescuela funcionando dentro del navegador (sin servidor), para GitHub Pages.
-// Es el MISMO código que el bot de verdad (Proyectos/Autoescuela Trofeo/Bot/src): aquí solo se cambian el disco
+// Es el MISMO código que el bot de verdad (Proyectos/Autoescuela_Trofeo/BOT_autoescuela-trofeo-bot/src): aquí solo se cambian el disco
 // (localStorage) y el servidor (las llamadas /api/... del panel y del chat se atienden en esta misma página).
 // La web y el panel comparten los datos: una práctica reservada en el chat de la web aparece en el panel.
 import * as app from 'bot/app.js';

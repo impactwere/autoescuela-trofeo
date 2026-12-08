@@ -1,5 +1,5 @@
 // Construye lo que publica GitHub Pages a partir del bot de la autoescuela:
-//   js/bot.js                 el motor del bot (mismo código que ../../Bot/src) para el navegador
+//   js/bot.js                 el motor del bot (mismo código que ../BOT_autoescuela-trofeo-bot/src) para el navegador
 //   js/datos-autoescuela.js   permisos, tarifas, bonos, horarios y preguntas de negocio.json (la web y el bot dicen lo mismo)
 //   panel/index.html          el panel del bot (Bot/public/index.html) con acceso, vuelta a la web y el motor dentro
 //   assets/fuentes/           la letra del panel
@@ -11,7 +11,7 @@ import { fileURLToPath } from 'node:url';
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const RAIZ = path.resolve(AQUI, '..');
-const BOT = path.resolve(process.env.BOT_DIR || path.join(RAIZ, '..', '..', 'Bot'));
+const BOT = path.resolve(process.env.BOT_DIR || path.join(RAIZ, '..', 'BOT_autoescuela-trofeo-bot'));
 if (!fs.existsSync(path.join(BOT, 'src', 'app.js'))) { console.error(`No encuentro el bot en ${BOT} (pon BOT_DIR=...)`); process.exit(1); }
 
 const ADAPT = path.join(AQUI, 'adaptadores');

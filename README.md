@@ -11,7 +11,7 @@ lo que la oficina contesta desde el panel llega al chat (mismo patrón que `ofz-
 | `index.html`, `css/sitio.css`, `js/sitio.js` | La página. Tarifas, bonos, calculadora, horarios, flota, permisos profesionales y preguntas salen de `js/datos-autoescuela.js` |
 | `js/chat.js`, `css/chat.css` | El chat de WhatsApp (visitante o «Probar como alumna»: Sara, con prácticas y examen de ejemplo) |
 | `panel/` | El panel de la oficina, generado a partir de `Bot/public/index.html` con los colores de Trofeo y la entrada «¿Quién entra?» |
-| `js/bot.js`, `js/datos-autoescuela.js` | **Generados** por `npm run construir` desde `../../Bot` (no se editan a mano) |
+| `js/bot.js`, `js/datos-autoescuela.js` | **Generados** por `npm run construir` desde `../BOT_autoescuela-trofeo-bot` (no se editan a mano) |
 | `fuente/` | `construir.mjs` (empaquetado con esbuild), `entrada.js` (rutas `/api/...` en el navegador), adaptadores de `fs`, `crypto`… y `prueba-navegador.mjs` |
 | `assets/` | Icono (trofeo), fuentes Barlow, icono de Google y fotos provisionales de Wikimedia Commons (créditos en el pie) |
 | «Dónde estamos» | Botón «Cómo llegar» (Google Maps), caja de opiniones y mapa que solo se carga al pulsar «Ver el mapa aquí». Los enlaces salen de la ficha: `mapa`, `resenas` y `valoracion` en `Bot/negocio.json` |
