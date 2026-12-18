@@ -221,4 +221,6 @@
   // ---------------------------------------------------------------- pie
   $('pieHorario').textContent = (A.apertura || [])[0] || '';
   $('piePermisos').innerHTML = [...lista.filter((p) => !p.combinado).map((p) => [p.corto, '#tarifas']), ...(A.otrosPermisos || []).map((o) => [o.corto || o.nombre, '#profesionales'])].map(([x, h]) => `<li><a href="${h}">${esc(x)}</a></li>`).join('');
+  // el formulario de la calculadora no se envía (antes onsubmit en línea; la CSP no admite atributos on*=)
+  document.getElementById('calcForm')?.addEventListener('submit', (e) => e.preventDefault());
 })();
