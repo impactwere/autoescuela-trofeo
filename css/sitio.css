@@ -185,7 +185,7 @@ p{margin:0}
 .pro-tarjeta .cod{font:800 italic 44px/1 var(--titular);color:var(--oro)}
 .pro-tarjeta h3{font-size:22px}
 .pro-tarjeta p{font-size:16px;color:rgb(255 255 255 / .9)}
-.pro-tarjeta .mas{margin-top:auto;font-weight:700;font-size:16px;color:var(--oro)}
+.pro-tarjeta .mas{margin-top:auto;font-weight:700;font-size:16px;color:#f7c96b}
 
 /* ---------- asistente */
 .asistente{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
@@ -335,3 +335,5 @@ tr.hoy td{background:var(--verde-3)}
 
 /* Aviso de demostración visible al cargar (encima de la cabecera) */
 .aviso-demo{margin:0;padding:7px 14px;text-align:center;background:var(--verde);color:#fff;font-size:12px;line-height:1.4}
+
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
