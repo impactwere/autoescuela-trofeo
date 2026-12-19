@@ -7,7 +7,7 @@
 <title>Panel de oficina · Autoescuela Trofeo</title>
 <link rel="icon" href="../assets/marca/icono.svg" type="image/svg+xml">
 <meta name="robots" content="noindex">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-cjlqIDgK7D+FTy+kkmBLcUV+y4aTHBoPUQ8tUExJOPA=' 'sha256-s7HFz2garBJNyUHkXenHLsory4Mpnljh4QFMP5Zmnzw='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-cjlqIDgK7D+FTy+kkmBLcUV+y4aTHBoPUQ8tUExJOPA=' 'sha256-07YwIb+i/ocQpzcuJZa6YS4ynuEwqh+3HmT4EPO5lMA='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="description" content="Panel de oficina de Autoescuela Trofeo (demostración de ImpactWere): alumnos, prácticas, pagos y conversaciones del asistente.">
 <meta name="theme-color" content="#14513f">
@@ -19,7 +19,7 @@
 @font-face{font-family:Fira;src:url(../assets/fuentes/fira-700-normal.woff2) format("woff2");font-weight:700}
 @font-face{font-family:Fira;src:url(../assets/fuentes/fira-800-italic.woff2) format("woff2");font-weight:800;font-style:italic}
 /* Señalización vial: azul de las señales de indicación, amarillo de obra, asfalto y blanco */
-:root{--azul:#14513f;--azul2:#0d3a2d;--amarillo:#f2b33d;--asfalto:#1f2429;--gris:#5b6670;--linea:#dfe4ea;--papel:#f3f5f8;--blanco:#fff;--verde:#1f8a4c;--rojo:#c8102e;--ambar:#b26b00;--wa:#0b141a;--wa2:#202c33;--wa-in:#005c4b}
+:root{--azul:#14513f;--azul2:#0d3a2d;--amarillo:#f2b33d;--asfalto:#1f2429;--gris:#5b6670;--linea:#dfe4ea;--papel:#f3f5f8;--blanco:#fff;--verde:#1a7742;--rojo:#c8102e;--ambar:#b26b00;--wa:#0b141a;--wa2:#202c33;--wa-in:#005c4b}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html,body{height:100%}
@@ -800,7 +800,7 @@ setInterval(refrescar, 1200);
   const cont = document.getElementById('cont');
   if (!cont) return;
   const reducido = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const tip = document.createElement('div'); tip.id = 'tip'; tip.setAttribute('role', 'tooltip'); document.body.appendChild(tip);
+  const tip = document.createElement('div'); tip.id = 'tip'; tip.setAttribute('role', 'tooltip'); tip.setAttribute('aria-hidden', 'true'); document.body.appendChild(tip);
   let ultima = '';
   const pestanaActual = () => [...document.querySelectorAll('#pestanas .sel, #pestanas [aria-selected="true"]')].map((b) => b.dataset.p || b.dataset.g || b.textContent).join('|');
 
