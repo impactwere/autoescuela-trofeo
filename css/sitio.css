@@ -332,3 +332,6 @@ tr.hoy td{background:var(--verde-3)}
 /* Menos ruido: los pasos y las funciones no se pulsan, así que no van en caja (context/06_Diseño_y_contenido/ANTI-RUIDO.md) */
 .paso{padding:22px 4px 12px;background:none;border:0;border-top:2px solid var(--linea);border-radius:0}
 .funcion{padding:10px 0 10px 16px;background:none;border:0;border-left:3px solid var(--oro);border-radius:0}
+
+/* Aviso de demostración visible al cargar (encima de la cabecera) */
+.aviso-demo{margin:0;padding:7px 14px;text-align:center;background:var(--verde);color:#fff;font-size:12px;line-height:1.4}
