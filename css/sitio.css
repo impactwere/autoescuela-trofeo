@@ -33,7 +33,7 @@ p{margin:0}
 .visualmente-oculto{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .saltar{position:absolute;left:12px;top:-60px;z-index:200;padding:12px 18px;border-radius:10px;background:var(--oro);color:var(--tinta);font-weight:700;text-decoration:none;transition:top .2s}
 .saltar:focus{top:12px}
-.antetitulo{display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin-bottom:14px;font:700 14px/1 var(--texto);letter-spacing:.14em;text-transform:uppercase;color:var(--verde)}
+.antetitulo{display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin-bottom:12px;font:700 16px/1.2 var(--texto);color:var(--verde)}
 .antetitulo::before{content:"";width:26px;height:4px;border-radius:2px;background:var(--oro)}
 .entradilla{max-width:60ch;margin-top:16px;color:var(--gris);font-size:18px}
 .tenue{color:var(--gris)}
@@ -117,7 +117,7 @@ p{margin:0}
 .lineas li b{font-weight:700;white-space:nowrap}
 .lineas li .ahorro{display:inline-block;margin-left:8px;padding:2px 8px;border-radius:999px;background:#fdf1d8;color:#8a5a00;font-size:14px;font-weight:700}
 .tarifa-acc{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:26px}
-.aviso-precios{margin-top:16px;font-size:14px;color:var(--gris)}
+.aviso-precios{margin-top:16px;font-size:14px;color:var(--gris);max-width:72ch}
 .aviso-precios b{color:var(--tinta)}
 
 /* ---------- calculadora */
