@@ -5,6 +5,8 @@
   const A = window.AE;
   if (!A) return;
   const $ = (id) => document.getElementById(id);
+  // la hora de aquí, aunque el móvil del visitante esté en otro huso (Canarias, de viaje…)
+  const enMadrid = () => new Date(new Date().toLocaleString('en-US', { timeZone: 'Europe/Madrid', hourCycle: 'h23' }));
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const euros = (n) => `${Number(n).toLocaleString('es-ES', { minimumFractionDigits: Number.isInteger(Number(n)) ? 0 : 2, maximumFractionDigits: 2 })} €`;
   const DIAS = ['Domingo', 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'];
@@ -123,7 +125,7 @@
   $('pasos').innerHTML = textos.map((t, i) => `<li class="paso"><h3>${esc(TITULOS[i] || `Paso ${i + 1}`)}</h3><p>${esc(t)}</p></li>`).join('');
 
   // ---------------------------------------------------------------- teórico
-  $('horarioAula').querySelector('tbody').innerHTML = (A.teorico?.horario || []).map((c) => `<tr${c.dia === new Date().getDay() ? ' class="hoy"' : ''}><td>${DIAS[c.dia]}${c.dia === new Date().getDay() ? ' <span class="pastilla-hoy">Hoy</span>' : ''}</td><td>${sin0(c.hora)} – ${sin0(c.fin)}</td><td>${esc(c.tema)}</td></tr>`).join('');
+  $('horarioAula').querySelector('tbody').innerHTML = (A.teorico?.horario || []).map((c) => `<tr${c.dia === enMadrid().getDay() ? ' class="hoy"' : ''}><td>${DIAS[c.dia]}${c.dia === enMadrid().getDay() ? ' <span class="pastilla-hoy">Hoy</span>' : ''}</td><td>${sin0(c.hora)} – ${sin0(c.fin)}</td><td>${esc(c.tema)}</td></tr>`).join('');
 
   // ---------------------------------------------------------------- prácticas y flota
   const P = A.practicas;
@@ -182,7 +184,7 @@
 
   // ---------------------------------------------------------------- horario de la oficina (con el día de hoy marcado)
   // Días seguidos con el mismo horario van en una fila («Lunes a viernes»); encima, si está abierta ahora.
-  const ahora = new Date(); const hoy = ahora.getDay();
+  const ahora = enMadrid(); const hoy = ahora.getDay();
   const tramos = (d) => A.horarioOficina[d] || [];
   const txtTramos = (t) => (t.length ? t.map(([a, b]) => `${sin0(a)} a ${sin0(b)}`).join(' y ') : 'Cerrado');
   const grupos = [];
