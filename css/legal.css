@@ -17,6 +17,7 @@ h2{font-size:28px;margin:40px 0 8px}
 table{width:100%;border-collapse:collapse;background:#fff;font-size:16px}
 th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--linea);vertical-align:top}
 th{background:#e9ece4}
+td a,.pie a{display:inline-block;padding:3px 0}
 .error{text-align:center;padding-top:12vh}
 .cifra{font-family:"Barlow Condensed",Impact,sans-serif;font-style:italic;font-weight:800;font-size:clamp(96px,22vw,200px);line-height:1;color:var(--oro);margin:0}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--verde);color:#fff;font-weight:700;text-decoration:none;margin:8px 6px}

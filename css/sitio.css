@@ -265,7 +265,7 @@ p{margin:0}
 .pie ul{margin:0;padding:0;list-style:none}
 .pie .marca b{color:#fff}.pie .marca small{color:rgb(255 255 255 / .6)}
 .pie-fin{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;padding-top:22px;border-top:1px solid rgb(255 255 255 / .14);font-size:14px;color:rgb(255 255 255 / .55)}
-.pie-fin a{min-height:auto;text-decoration:underline;text-underline-offset:2px}
+.pie-fin a{display:inline;min-height:auto;text-decoration:underline;text-underline-offset:2px}
 
 /* ---------- barra de acción en el móvil */
 .barra-movil{display:none}
@@ -310,6 +310,10 @@ p{margin:0}
 .foto-ancha{aspect-ratio:96/50}
 @media (min-width:981px){#teorico .doble{align-items:stretch}#teorico .foto-ancha{aspect-ratio:auto;height:100%;min-height:360px}}
 @media (max-width:400px){.marca small{display:none}.cab .wrap{gap:12px}}
+/* 320 px: la tabla del aula se estrecha en vez de empujar la página */
+@media (max-width:360px){.horario{font-size:14px}.horario th,.horario td{padding:10px 5px}.horario td{overflow-wrap:anywhere}}
+/* en tableta el botón del asistente no se queda encima de los créditos */
+@media (min-width:621px) and (max-width:1100px){.pie{padding-bottom:96px}}
 .pastilla-hoy{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;background:var(--oro);color:var(--tinta);font-size:12px;font-weight:800;vertical-align:1px}
 tr.hoy td{background:var(--verde-3)}
 .pie-boton{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left}
