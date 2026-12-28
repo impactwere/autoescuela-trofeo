@@ -31,5 +31,5 @@ npm run ver         # servidor local en http://localhost:8080
 - **Datos por confirmar** con la autoescuela (lista en `Bot/negocio.json` → `_porConfirmar`): precios, teléfono, Bizum,
   horario de oficina y del aula, profesores y vehículos. En la web los precios se marcan como orientativos.
 - **Fotos**: son provisionales (stock con licencia); sustituir por fotos de la autoescuela, sus coches y su aula.
-- Publicada en https://impactwere.github.io/autoescuela-trofeo/ (repositorio público `impactwere/autoescuela-trofeo`, GitHub Pages
+- Publicada en https://impactwere.com/autoescuela-trofeo/ (repositorio público `impactwere/autoescuela-trofeo`, GitHub Pages
   desde `main`). Para actualizarla: `npm run construir`, `npm run probar`, commit y `git push`.

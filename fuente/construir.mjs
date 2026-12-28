@@ -77,8 +77,8 @@ const horasLD = [];
 for (const [d, tramos] of Object.entries(N.horarioOficina || {})) for (const [a, b] of tramos) horasLD.push({ '@type': 'OpeningHoursSpecification', dayOfWeek: DIAS_LD[d], opens: a, closes: b });
 // la calle sin número (está por confirmar y la web tampoco lo enseña)
 const ld = {
-  '@context': 'https://schema.org', '@type': 'DrivingSchool', name: N.nombre, url: 'https://impactwere.github.io/autoescuela-trofeo/',
-  image: 'https://impactwere.github.io/autoescuela-trofeo/share.jpg', hasMap: web.mapa, priceRange: '€€',
+  '@context': 'https://schema.org', '@type': 'DrivingSchool', name: N.nombre, url: 'https://impactwere.com/autoescuela-trofeo/',
+  image: 'https://impactwere.com/autoescuela-trofeo/share.jpg', hasMap: web.mapa, priceRange: '€€',
   address: { '@type': 'PostalAddress', streetAddress: N.direccion.replace(/,\s*\d+.*$/, ''), addressLocality: N.ciudad, addressRegion: N.provincia || 'Guadalajara', addressCountry: 'ES' },
   openingHoursSpecification: horasLD,
   makesOffer: (N.permisos || []).map((p) => ({ '@type': 'Offer', name: `Matrícula ${p.nombre}`, price: p.matricula, priceCurrency: 'EUR' })),
